@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VCS
+.git
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Development docs (not for distribution)
+CLAUDE.md
+arvo-geo-modifications.md
+wordpress-geo-brief.md
+docs/
+
+# Build artifacts
+*.zip

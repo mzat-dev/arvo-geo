@@ -1,0 +1,348 @@
+/**
+ * Arvo GEO — Admin Styles
+ *
+ * Custom properties and base styles for the plugin admin pages.
+ */
+
+:root {
+	/* Company colors */
+	--wpgeo-color-openai: #10a37f;
+	--wpgeo-color-anthropic: #d4a574;
+	--wpgeo-color-perplexity: #1a73e8;
+	--wpgeo-color-google: #ea4335;
+	--wpgeo-color-apple: #555555;
+	--wpgeo-color-meta: #0866ff;
+	--wpgeo-color-amazon: #ff9900;
+	--wpgeo-color-bytedance: #010101;
+	--wpgeo-color-commoncrawl: #666666;
+	--wpgeo-color-cohere: #39594d;
+	--wpgeo-color-deepseek: #4d6bfe;
+	--wpgeo-color-unknown: #999999;
+
+	/* Status colors */
+	--wpgeo-color-active: #22c55e;
+	--wpgeo-color-warning: #eab308;
+	--wpgeo-color-error: #ef4444;
+	--wpgeo-color-neutral: #6b7280;
+
+	/* GEO score colors */
+	--wpgeo-score-good: #00a32a;
+	--wpgeo-score-ok: #dba617;
+	--wpgeo-score-poor: #d63638;
+
+	/* WordPress admin colors */
+	--wpgeo-color-primary: #2271b1;
+	--wpgeo-color-primary-hover: #135e96;
+	--wpgeo-color-bg: #f0f0f1;
+	--wpgeo-color-card-bg: #ffffff;
+	--wpgeo-color-border: #c3c4c7;
+	--wpgeo-color-text: #1d2327;
+	--wpgeo-color-text-light: #50575e;
+
+	/* Section accent */
+	--wpgeo-color-section-content: #6366f1;
+}
+
+/* Dashboard grid — 12-column layout */
+.wpgeo-grid {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap: 20px;
+	margin-top: 20px;
+}
+
+/* Column spans */
+.wpgeo-col-4  { grid-column: span 4; }
+.wpgeo-col-6  { grid-column: span 6; }
+.wpgeo-col-8  { grid-column: span 8; }
+.wpgeo-col-12 { grid-column: span 12; }
+
+/* Dashboard section wrapper (sub-grid) */
+.wpgeo-section {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap: 20px;
+}
+
+/* Dashboard section headings */
+.wpgeo-section-heading {
+	grid-column: 1 / -1;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 12px 0 0;
+	padding: 0;
+}
+
+.wpgeo-section-heading h2 {
+	font-size: 13px;
+	font-weight: 700;
+	margin: 0;
+	color: var(--wpgeo-color-text-light);
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	white-space: nowrap;
+}
+
+.wpgeo-section-heading::after {
+	content: '';
+	flex: 1;
+	height: 1px;
+	background: var(--wpgeo-color-border);
+}
+
+.wpgeo-section-dot {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+
+/* Section accent — colored top border on cards */
+.wpgeo-section--overview .wpgeo-card  { border-top: 3px solid var(--wpgeo-color-primary); }
+.wpgeo-section--activity .wpgeo-card  { border-top: 3px solid var(--wpgeo-color-active); }
+.wpgeo-section--crawlers .wpgeo-card  { border-top: 3px solid var(--wpgeo-color-warning); }
+.wpgeo-section--content .wpgeo-card   { border-top: 3px solid var(--wpgeo-color-section-content); }
+.wpgeo-section--traffic .wpgeo-card   { border-top: 3px solid var(--wpgeo-color-error); }
+
+/* Card */
+.wpgeo-card {
+	background: var(--wpgeo-color-card-bg);
+	border: 1px solid var(--wpgeo-color-border);
+	border-radius: 8px;
+	padding: 20px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wpgeo-card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.wpgeo-card h3 {
+	margin-top: 0;
+	margin-bottom: 12px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+/* Card with colored left accent */
+.wpgeo-card--accent {
+	border-left: 4px solid var(--wpgeo-color-primary);
+}
+.wpgeo-card--accent-green { border-left-color: var(--wpgeo-color-active); }
+.wpgeo-card--accent-orange { border-left-color: var(--wpgeo-color-warning); }
+.wpgeo-card--accent-red { border-left-color: var(--wpgeo-color-error); }
+.wpgeo-card--accent-blue { border-left-color: var(--wpgeo-color-primary); }
+
+/* Time range bar */
+.wpgeo-range-bar {
+	display: flex;
+	gap: 4px;
+	margin-top: 15px;
+	position: sticky;
+	top: 32px;
+	background: var(--wpgeo-color-bg);
+	padding: 8px 0;
+	z-index: 10;
+}
+
+.wpgeo-range-btn {
+	padding: 6px 16px;
+	border: 1px solid var(--wpgeo-color-border);
+	border-radius: 4px;
+	text-decoration: none;
+	color: var(--wpgeo-color-text);
+	font-size: 13px;
+	background: var(--wpgeo-color-card-bg);
+}
+
+.wpgeo-range-btn.active {
+	background: var(--wpgeo-color-primary);
+	color: #fff;
+	border-color: var(--wpgeo-color-primary);
+}
+
+/* KPI cards */
+.wpgeo-kpi-grid {
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+}
+
+.wpgeo-kpi {
+	flex: 1;
+	min-width: 100px;
+	text-align: center;
+}
+
+.wpgeo-kpi-value {
+	font-size: 28px;
+	font-weight: 700;
+	color: var(--wpgeo-color-text);
+	line-height: 1.2;
+}
+
+.wpgeo-kpi-label {
+	font-size: 12px;
+	color: var(--wpgeo-color-text-light);
+	margin-top: 4px;
+}
+
+/* Activity feed */
+.wpgeo-feed-list {
+	font-family: monospace;
+	font-size: 12px;
+	background: #1e1e1e;
+	color: #e0e0e0;
+	border-radius: 6px;
+	padding: 12px;
+	max-height: 250px;
+	overflow-y: auto;
+}
+
+.wpgeo-feed-item {
+	padding: 4px 0;
+	border-bottom: 1px solid #333;
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.wpgeo-feed-item:last-child {
+	border-bottom: none;
+}
+
+.wpgeo-feed-crawler {
+	color: var(--wpgeo-color-active);
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.wpgeo-feed-path {
+	flex: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: #aaa;
+}
+
+.wpgeo-feed-time {
+	color: #666;
+	white-space: nowrap;
+	font-size: 11px;
+}
+
+
+/* Badge pills */
+.wpgeo-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 10px;
+	border-radius: 20px;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+.wpgeo-badge--search { background: #dcfce7; color: #166534; }
+.wpgeo-badge--training { background: #fef3c7; color: #92400e; }
+.wpgeo-badge--user { background: #dbeafe; color: #1e40af; }
+.wpgeo-badge--unknown { background: #f3f4f6; color: #6b7280; }
+
+/* Info box */
+.wpgeo-info-box {
+	display: flex;
+	gap: 12px;
+	padding: 16px 20px;
+	border-radius: 8px;
+	font-size: 13px;
+	line-height: 1.6;
+	margin-bottom: 20px;
+}
+.wpgeo-info-box--blue { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; }
+.wpgeo-info-box--green { background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534; }
+.wpgeo-info-box--yellow { background: #fefce8; border: 1px solid #fde68a; color: #854d0e; }
+.wpgeo-info-box__icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+
+/* Company avatar dot */
+.wpgeo-company-dot {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+
+/* AJAX fade-in */
+.wpgeo-widget-loading { opacity: 0.4; }
+.wpgeo-widget-loaded {
+	opacity: 1;
+	transition: opacity 0.3s ease;
+}
+
+/* Crawler type section cards */
+.wpgeo-type-section {
+	border: 1px solid var(--wpgeo-color-border);
+	border-radius: 8px;
+	padding: 16px 20px;
+	margin-bottom: 16px;
+	background: var(--wpgeo-color-card-bg);
+}
+.wpgeo-type-section h4 {
+	margin: 0 0 4px;
+	font-size: 14px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+.wpgeo-type-section p {
+	margin: 0 0 12px;
+	font-size: 12px;
+	color: var(--wpgeo-color-text-light);
+}
+.wpgeo-type-section--search { border-left: 4px solid var(--wpgeo-color-active); }
+.wpgeo-type-section--training { border-left: 4px solid var(--wpgeo-color-warning); }
+.wpgeo-type-section--user { border-left: 4px solid var(--wpgeo-color-primary); }
+
+/* Skeleton loading */
+.wpgeo-skeleton {
+	background: linear-gradient(90deg, #f0f0f1 25%, #e0e0e0 50%, #f0f0f1 75%);
+	background-size: 200% 100%;
+	animation: wpgeo-shimmer 1.5s infinite;
+	border-radius: 4px;
+}
+
+@keyframes wpgeo-shimmer {
+	0% { background-position: 200% 0; }
+	100% { background-position: -200% 0; }
+}
+
+/* Opt-in modal */
+.wpgeo-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	z-index: 100000;
+}
+
+.wpgeo-modal-content {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background: #fff;
+	border-radius: 12px;
+	padding: 30px;
+	max-width: 500px;
+	width: 90%;
+	z-index: 100001;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.wpgeo-modal-content h2 {
+	margin-top: 0;
+}

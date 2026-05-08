@@ -1,0 +1,1799 @@
+# German translations for Arvo GEO package.
+# Copyright (C) 2026 THE Arvo GEO'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Arvo GEO package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Arvo GEO 1.0.0\n"
+"Report-Msgid-Bugs-To: hello@arvogeo.com\n"
+"POT-Creation-Date: 2026-05-08 16:28+0200\n"
+"PO-Revision-Date: 2026-04-15 12:00+0200\n"
+"Last-Translator: Arvo GEO Team\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: includes/class-wpgeo-access-control.php:438
+msgid "Access control settings saved."
+msgstr "Zugriffskontrolleinstellungen gespeichert."
+
+#: includes/class-wpgeo-access-control.php:450
+msgid "Allow All (default)"
+msgstr "Alle erlauben (Standard)"
+
+#: includes/class-wpgeo-access-control.php:451
+msgid "Block All AI Crawlers"
+msgstr "Alle AI-Crawler blockieren"
+
+#: includes/class-wpgeo-access-control.php:452
+msgid "Selective (block checked crawlers)"
+msgstr "Selektiv (markierte Crawler blockieren)"
+
+#: includes/class-wpgeo-access-control.php:455
+msgid "403 Forbidden"
+msgstr "403 Forbidden"
+
+#: includes/class-wpgeo-access-control.php:456
+msgid "401 Unauthorized"
+msgstr "401 Unauthorized"
+
+#: includes/class-wpgeo-access-control.php:457
+msgid "Serve page + noai meta tag"
+msgstr "Seite ausliefern + noai-Meta-Tag"
+
+#: includes/class-wpgeo-access-control.php:458
+msgid "Serve page + replace content"
+msgstr "Seite ausliefern + Inhalt ersetzen"
+
+#: includes/class-wpgeo-access-control.php:474
+msgid "Arvo GEO — AI Access Control"
+msgstr "Arvo GEO — AI-Zugriffskontrolle"
+
+#: includes/class-wpgeo-access-control.php:481
+msgid "Understanding AI Crawler Types"
+msgstr "AI-Crawler-Typen verstehen"
+
+#: includes/class-wpgeo-access-control.php:482
+msgid "Search"
+msgstr "Suche"
+
+#: includes/class-wpgeo-access-control.php:483
+msgid ""
+"Used by AI search engines (ChatGPT search, Perplexity, Amazon) to answer "
+"user queries in real time. Blocking them means your content won't appear in "
+"AI search results."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:485
+msgid "Training"
+msgstr "Training"
+
+#: includes/class-wpgeo-access-control.php:486
+msgid ""
+"Used to download content for AI model training. Blocking them prevents your "
+"content from being used to train future models, but doesn't affect search "
+"visibility."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:488
+msgid "User"
+msgstr "Benutzer"
+
+#: includes/class-wpgeo-access-control.php:489
+msgid ""
+"Triggered when a user explicitly asks an AI to visit a specific URL (e.g. "
+"\"summarize this page\"). Blocking is generally not recommended."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:496
+msgid "Site-Wide Mode"
+msgstr "Websiteweiter Modus"
+
+#: includes/class-wpgeo-access-control.php:499
+msgid "Access Mode"
+msgstr "Zugriffsmodus"
+
+#: includes/class-wpgeo-access-control.php:510
+msgid "Response Type"
+msgstr "Antworttyp"
+
+#: includes/class-wpgeo-access-control.php:520
+msgid "Block Message"
+msgstr "Blockierungsnachricht"
+
+#: includes/class-wpgeo-access-control.php:525
+msgid "Selective Blocking — Crawlers"
+msgstr "Selektive Blockierung — Crawler"
+
+#: includes/class-wpgeo-access-control.php:526
+msgid "Used when mode is \"Selective\". Checked crawlers will be blocked."
+msgstr ""
+"Wird verwendet, wenn der Modus \"Selektiv\" ist. Markierte Crawler werden "
+"blockiert."
+
+#: includes/class-wpgeo-access-control.php:531
+msgid "Search Crawlers"
+msgstr "Such-Crawler"
+
+#: includes/class-wpgeo-access-control.php:532
+msgid ""
+"These crawlers fetch your content to answer user queries in AI search "
+"engines. Blocking = invisible in AI search results."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:535
+msgid "Training Crawlers"
+msgstr "Trainings-Crawler"
+
+#: includes/class-wpgeo-access-control.php:536
+msgid ""
+"These crawlers download content to train AI models. Blocking = your content "
+"won't be used for future model training."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:539
+msgid "User Agents"
+msgstr "Benutzer-Agenten"
+
+#: includes/class-wpgeo-access-control.php:540
+msgid ""
+"Triggered when a user asks an AI to visit a specific URL. Blocking is "
+"generally not recommended."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:566
+msgid "Post Type Access"
+msgstr "Zugriff nach Inhaltstyp"
+
+#: includes/class-wpgeo-access-control.php:567
+msgid "Control which crawler types can access each post type."
+msgstr "Steuern Sie, welche Crawler-Typen auf jeden Inhaltstyp zugreifen können."
+
+#: includes/class-wpgeo-access-control.php:571
+#: includes/class-wpgeo-settings.php:708
+msgid "Post Type"
+msgstr "Inhaltstyp"
+
+#: includes/class-wpgeo-access-control.php:572
+msgid "Access"
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:584
+#: includes/class-wpgeo-metabox.php:198
+msgid "Allow All"
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:585
+#: includes/class-wpgeo-metabox.php:199
+msgid "Block Training Only"
+msgstr "Nur Training blockieren"
+
+#: includes/class-wpgeo-access-control.php:586
+#: includes/class-wpgeo-metabox.php:200
+msgid "Block Search Only"
+msgstr "Nur Suche blockieren"
+
+#: includes/class-wpgeo-access-control.php:587
+#: includes/class-wpgeo-metabox.php:201
+msgid "Block All"
+msgstr "Alles blockieren"
+
+#: includes/class-wpgeo-access-control.php:595
+msgid "URL Pattern Rules"
+msgstr "URL-Musterregeln"
+
+#: includes/class-wpgeo-access-control.php:596
+msgid "Use * as wildcard. Example: /internal/*, /pricing/*"
+msgstr "Verwende * als Platzhalter. Beispiel: /internal/*, /pricing/*"
+
+#: includes/class-wpgeo-access-control.php:600
+msgid "Pattern"
+msgstr "Muster"
+
+#: includes/class-wpgeo-access-control.php:601
+msgid "Action"
+msgstr "Aktion"
+
+#: includes/class-wpgeo-access-control.php:602
+msgid "Scope"
+msgstr "Geltungsbereich"
+
+#: includes/class-wpgeo-access-control.php:616
+#: includes/class-wpgeo-robots.php:215
+msgid "Block"
+msgstr "Blockieren"
+
+#: includes/class-wpgeo-access-control.php:617
+#: includes/class-wpgeo-robots.php:214
+msgid "Allow"
+msgstr "Erlauben"
+
+#: includes/class-wpgeo-access-control.php:622
+msgid "All crawlers"
+msgstr "Alle Crawler"
+
+#: includes/class-wpgeo-access-control.php:623
+msgid "Training only"
+msgstr "Nur Training"
+
+#: includes/class-wpgeo-access-control.php:624
+msgid "Search only"
+msgstr "Nur Suche"
+
+#: includes/class-wpgeo-access-control.php:625
+msgid "User only"
+msgstr "Nur Benutzer"
+
+#: includes/class-wpgeo-access-control.php:632
+msgid "+ Add Rule"
+msgstr "+ Regel hinzufügen"
+
+#: includes/class-wpgeo-access-control.php:634
+msgid "Save Access Control"
+msgstr "Zugriffskontrolle speichern"
+
+#: includes/class-wpgeo-admin-bar.php:80
+#, php-format
+msgid "AI Crawls Today: %d"
+msgstr "AI-Crawls heute: %d"
+
+#: includes/class-wpgeo-admin-bar.php:97
+#, php-format
+msgid "Last: %1$s (%2$s ago)"
+msgstr "Letzter: %1$s (vor %2$s)"
+
+#: includes/class-wpgeo-admin-bar.php:106
+msgid "Open Dashboard"
+msgstr "Dashboard öffnen"
+
+#: includes/class-wpgeo-content-analysis.php:195
+#: includes/class-wpgeo-content-analysis.php:204
+#: includes/class-wpgeo-dashboard.php:907 includes/class-wpgeo-llms-txt.php:267
+msgid "Permission denied."
+msgstr "Zugriff verweigert."
+
+#: includes/class-wpgeo-content-analysis.php:200
+msgid "Invalid post ID."
+msgstr "Ungültige Beitrags-ID."
+
+#: includes/class-wpgeo-content-analysis.php:223
+msgid "llms.txt file present"
+msgstr "llms.txt-Datei vorhanden"
+
+#: includes/class-wpgeo-content-analysis.php:229
+msgid "Schema JSON-LD active"
+msgstr "Schema JSON-LD aktiv"
+
+#: includes/class-wpgeo-content-analysis.php:235
+msgid "AI meta tags active"
+msgstr "AI-Meta-Tags aktiv"
+
+#: includes/class-wpgeo-content-analysis.php:241
+msgid "AI site description configured"
+msgstr "AI-Webseitenbeschreibung konfiguriert"
+
+#: includes/class-wpgeo-content-analysis.php:247
+msgid "Entity type configured"
+msgstr "Entitätstyp konfiguriert"
+
+#: includes/class-wpgeo-content-analysis.php:254
+msgid "10+ published posts"
+msgstr "10+ veröffentlichte Beiträge"
+
+#: includes/class-wpgeo-content-analysis.php:272
+msgid "Content updated within 30 days"
+msgstr "Inhalt innerhalb von 30 Tagen aktualisiert"
+
+#: includes/class-wpgeo-content-analysis.php:286
+msgid "50%+ categories have descriptions"
+msgstr "50%+ der Kategorien haben Beschreibungen"
+
+#: includes/class-wpgeo-content-analysis.php:300
+msgid "50%+ authors have bios"
+msgstr "50%+ der Autoren haben Biografien"
+
+#: includes/class-wpgeo-content-analysis.php:307
+msgid "SEO plugin detected"
+msgstr "SEO-Plugin erkannt"
+
+#: includes/class-wpgeo-dashboard.php:30 includes/class-wpgeo-dashboard.php:58
+msgid "GEO Score & Status"
+msgstr "GEO-Bewertung & Status"
+
+#: includes/class-wpgeo-dashboard.php:31 includes/class-wpgeo-dashboard.php:59
+msgid "KPI Summary"
+msgstr "KPI-Zusammenfassung"
+
+#: includes/class-wpgeo-dashboard.php:32 includes/class-wpgeo-dashboard.php:120
+#: includes/class-wpgeo-dashboard.php:245
+msgid "Crawler Leaderboard"
+msgstr "Crawler-Rangliste"
+
+#: includes/class-wpgeo-dashboard.php:33 includes/class-wpgeo-dashboard.php:61
+#: includes/class-wpgeo-dashboard.php:289
+msgid "Activity Feed"
+msgstr "Aktivitätsfeed"
+
+#: includes/class-wpgeo-dashboard.php:34 includes/class-wpgeo-dashboard.php:60
+msgid "Posts Needing Optimization"
+msgstr "Beiträge, die Optimierung benötigen"
+
+#: includes/class-wpgeo-dashboard.php:35 includes/class-wpgeo-dashboard.php:80
+msgid "Crawl Volume Timeline"
+msgstr "Crawl-Volumen Zeitverlauf"
+
+#: includes/class-wpgeo-dashboard.php:36 includes/class-wpgeo-dashboard.php:121
+msgid "Crawler Type Breakdown"
+msgstr "Aufschlüsselung nach Crawler-Typ"
+
+#: includes/class-wpgeo-dashboard.php:37 includes/class-wpgeo-dashboard.php:141
+msgid "Content Insights"
+msgstr "Inhaltsanalyse"
+
+#: includes/class-wpgeo-dashboard.php:38 includes/class-wpgeo-dashboard.php:81
+msgid "Hourly Activity Heatmap"
+msgstr "Stündliche Aktivitäts-Heatmap"
+
+#: includes/class-wpgeo-dashboard.php:39 includes/class-wpgeo-dashboard.php:142
+msgid "Content Type Popularity"
+msgstr "Beliebtheit nach Inhaltstyp"
+
+#: includes/class-wpgeo-dashboard.php:40 includes/class-wpgeo-dashboard.php:122
+msgid "Unknown Bot Detection"
+msgstr "Erkennung unbekannter Bots"
+
+#: includes/class-wpgeo-dashboard.php:41 includes/class-wpgeo-dashboard.php:100
+msgid "AI Referral Traffic"
+msgstr "AI-Referral-Traffic"
+
+#: includes/class-wpgeo-dashboard.php:42 includes/class-wpgeo-dashboard.php:101
+msgid "Access Control Stats"
+msgstr "Zugriffskontroll-Statistiken"
+
+#: includes/class-wpgeo-dashboard.php:46
+msgid "Arvo GEO — Dashboard"
+msgstr "Arvo GEO — Dashboard"
+
+#: includes/class-wpgeo-dashboard.php:53
+msgid "Overview"
+msgstr "Übersicht"
+
+#: includes/class-wpgeo-dashboard.php:75
+msgid "Crawl Activity"
+msgstr "Crawl-Aktivität"
+
+#: includes/class-wpgeo-dashboard.php:95
+msgid "Traffic & Access"
+msgstr "Traffic & Zugriff"
+
+#: includes/class-wpgeo-dashboard.php:115
+msgid "Crawler Intelligence"
+msgstr "Crawler-Intelligence"
+
+#: includes/class-wpgeo-dashboard.php:136
+msgid "Content Performance"
+msgstr "Inhalts-Performance"
+
+#: includes/class-wpgeo-dashboard.php:159
+#, php-format
+msgid "Arvo GEO v%3$s — %1$sContact support%2$s"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:206
+msgid "Total AI Crawls"
+msgstr "AI-Crawls gesamt"
+
+#: includes/class-wpgeo-dashboard.php:210
+#: includes/class-wpgeo-dashboard.php:975
+msgid "Active Crawlers"
+msgstr "Aktive Crawler"
+
+#: includes/class-wpgeo-dashboard.php:214
+#: includes/class-wpgeo-dashboard.php:979
+msgid "Pages Discovered"
+msgstr "Entdeckte Seiten"
+
+#: includes/class-wpgeo-dashboard.php:218
+msgid "Avg/Day"
+msgstr "Durchschn./Tag"
+
+#: includes/class-wpgeo-dashboard.php:250 includes/class-wpgeo-robots.php:197
+msgid "Crawler"
+msgstr "Crawler"
+
+#: includes/class-wpgeo-dashboard.php:251 includes/class-wpgeo-robots.php:198
+msgid "Company"
+msgstr "Unternehmen"
+
+#: includes/class-wpgeo-dashboard.php:252 includes/class-wpgeo-robots.php:199
+#: includes/class-wpgeo-settings.php:747
+msgid "Type"
+msgstr "Typ"
+
+#: includes/class-wpgeo-dashboard.php:253
+#: includes/class-wpgeo-dashboard.php:668
+msgid "Hits"
+msgstr "Zugriffe"
+
+#: includes/class-wpgeo-dashboard.php:265
+msgid "No crawler activity yet. Data appears after AI bots visit your site."
+msgstr ""
+"Noch keine Crawler-Aktivität. Daten erscheinen, nachdem AI-Bots deine "
+"Website besucht haben."
+
+#: includes/class-wpgeo-dashboard.php:298 includes/class-wpgeo-settings.php:534
+msgid "ago"
+msgstr "her"
+
+#: includes/class-wpgeo-dashboard.php:303
+msgid "No activity yet."
+msgstr "Noch keine Aktivität."
+
+#: includes/class-wpgeo-dashboard.php:352
+#: includes/class-wpgeo-dashboard.php:393
+#: includes/class-wpgeo-dashboard.php:416
+#: includes/class-wpgeo-dashboard.php:437
+#: includes/class-wpgeo-dashboard.php:486
+#: includes/class-wpgeo-dashboard.php:574
+#: includes/class-wpgeo-dashboard.php:612
+#: includes/class-wpgeo-dashboard.php:636
+#: includes/class-wpgeo-dashboard.php:1093
+#: includes/class-wpgeo-dashboard.php:1125
+#: includes/class-wpgeo-dashboard.php:1148
+#: includes/class-wpgeo-dashboard.php:1170
+#: includes/class-wpgeo-dashboard.php:1216
+#: includes/class-wpgeo-dashboard.php:1292
+#: includes/class-wpgeo-dashboard.php:1320
+#: includes/class-wpgeo-dashboard.php:1342
+msgid "No data yet."
+msgstr "Noch keine Daten."
+
+#: includes/class-wpgeo-dashboard.php:411
+#: includes/class-wpgeo-dashboard.php:1143
+msgid "crawlers"
+msgstr "Crawler"
+
+#: includes/class-wpgeo-dashboard.php:430
+msgid "Page"
+msgstr "Seite"
+
+#: includes/class-wpgeo-dashboard.php:430
+msgid "Crawls"
+msgstr "Crawls"
+
+#: includes/class-wpgeo-dashboard.php:430
+msgid "Crawlers"
+msgstr "Crawler"
+
+#: includes/class-wpgeo-dashboard.php:458
+msgid "crawls"
+msgstr "Crawls"
+
+#: includes/class-wpgeo-dashboard.php:462
+#: includes/class-wpgeo-dashboard.php:507
+#: includes/class-wpgeo-dashboard.php:1192
+#: includes/class-wpgeo-dashboard.php:1237
+msgid "All content has been crawled!"
+msgstr "Alle Inhalte wurden gecrawlt!"
+
+#: includes/class-wpgeo-dashboard.php:474
+#: includes/class-wpgeo-dashboard.php:1204
+msgid "Most Crawled"
+msgstr "Am häufigsten gecrawlt"
+
+#: includes/class-wpgeo-dashboard.php:489
+#: includes/class-wpgeo-dashboard.php:1219
+msgid "Never Crawled"
+msgstr "Nie gecrawlt"
+
+#: includes/class-wpgeo-dashboard.php:604
+#: includes/class-wpgeo-dashboard.php:1312 includes/class-wpgeo-metabox.php:100
+msgid "GEO Score"
+msgstr "GEO Score"
+
+#: includes/class-wpgeo-dashboard.php:641
+msgid "Freshness impact analysis requires at least 30 days of data."
+msgstr ""
+"Die Analyse der Aktualitätsauswirkung erfordert mindestens 30 Tage an Daten."
+
+#: includes/class-wpgeo-dashboard.php:652
+#: includes/class-wpgeo-dashboard.php:1357
+msgid "Fresh content crawls"
+msgstr "Crawls aktueller Inhalte"
+
+#: includes/class-wpgeo-dashboard.php:653
+#: includes/class-wpgeo-dashboard.php:1358
+msgid "Stale content crawls"
+msgstr "Crawls veralteter Inhalte"
+
+#: includes/class-wpgeo-dashboard.php:668
+msgid "First Seen"
+msgstr "Erstmals gesehen"
+
+#: includes/class-wpgeo-dashboard.php:676
+#: includes/class-wpgeo-dashboard.php:1380
+msgid "No unknown bots detected."
+msgstr "Keine unbekannten Bots erkannt."
+
+#: includes/class-wpgeo-dashboard.php:689
+msgid "Source"
+msgstr "Quelle"
+
+#: includes/class-wpgeo-dashboard.php:689
+msgid "Visits"
+msgstr "Besuche"
+
+#: includes/class-wpgeo-dashboard.php:689
+msgid "Avg GEO"
+msgstr "Durchschn. GEO"
+
+#: includes/class-wpgeo-dashboard.php:695
+#: includes/class-wpgeo-dashboard.php:1401
+msgid "No AI referral traffic detected yet."
+msgstr "Noch kein AI-Referral-Traffic erkannt."
+
+#: includes/class-wpgeo-dashboard.php:708
+#: includes/class-wpgeo-dashboard.php:1415
+msgid "Mode"
+msgstr "Modus"
+
+#: includes/class-wpgeo-dashboard.php:709
+#: includes/class-wpgeo-dashboard.php:1416
+msgid "Blocked"
+msgstr "Blockiert"
+
+#: includes/class-wpgeo-dashboard.php:710
+#: includes/class-wpgeo-dashboard.php:1417
+msgid "Block Rate"
+msgstr "Blockierungsrate"
+
+#: includes/class-wpgeo-dashboard.php:715
+msgid "Widget data loading..."
+msgstr "Widget-Daten werden geladen..."
+
+#: includes/class-wpgeo-dashboard.php:761
+msgid "Global GEO Score"
+msgstr "Globaler GEO Score"
+
+#: includes/class-wpgeo-dashboard.php:806
+msgid "No posts found."
+msgstr "Keine Beiträge gefunden."
+
+#: includes/class-wpgeo-dashboard.php:858
+msgid "Excellent (70-100)"
+msgstr "Ausgezeichnet (70-100)"
+
+#: includes/class-wpgeo-dashboard.php:859
+msgid "Good (40-69)"
+msgstr "Gut (40-69)"
+
+#: includes/class-wpgeo-dashboard.php:860
+msgid "Poor (0-39)"
+msgstr "Schlecht (0-39)"
+
+#: includes/class-wpgeo-dashboard.php:971
+msgid "Total Crawls"
+msgstr "Gesamte Crawls"
+
+#: includes/class-wpgeo-dashboard.php:983
+msgid "Avg / Day"
+msgstr "Durchschn. / Tag"
+
+#: includes/class-wpgeo-dashboard.php:1006
+msgid "No crawler data yet."
+msgstr "Noch keine Crawler-Daten."
+
+#: includes/class-wpgeo-dashboard.php:1043
+msgid "No recent activity."
+msgstr "Keine aktuelle Aktivität."
+
+#: includes/class-wpgeo-dashboard.php:1361
+msgid "Requires at least 7 days of data."
+msgstr "Erfordert mindestens 7 Tage Daten."
+
+#: includes/class-wpgeo-dashboard.php:1422
+msgid "No data available."
+msgstr "Keine Daten verfügbar."
+
+#: includes/class-wpgeo-llms-txt.php:55
+#, php-format
+msgid "Last generated: %s"
+msgstr "Zuletzt generiert: %s"
+
+#: includes/class-wpgeo-llms-txt.php:71
+msgid "Main Pages"
+msgstr "Hauptseiten"
+
+#: includes/class-wpgeo-llms-txt.php:93
+msgid "Content Categories"
+msgstr "Inhaltskategorien"
+
+#: includes/class-wpgeo-llms-txt.php:100
+#, php-format
+msgid "%d articles"
+msgstr "%d Artikel"
+
+#: includes/class-wpgeo-llms-txt.php:131
+msgid "Recent Content"
+msgstr "Aktuelle Inhalte"
+
+#: includes/class-wpgeo-llms-txt.php:143
+#, php-format
+msgid "updated: %s"
+msgstr "aktualisiert: %s"
+
+#: includes/class-wpgeo-llms-txt.php:153
+msgid "Optional"
+msgstr "Optional"
+
+#: includes/class-wpgeo-llms-txt.php:158
+msgid "RSS Feed"
+msgstr "RSS-Feed"
+
+#: includes/class-wpgeo-llms-txt.php:162
+msgid "XML Sitemap"
+msgstr "XML-Sitemap"
+
+#: includes/class-wpgeo-llms-txt.php:165 includes/class-wpgeo-settings.php:156
+#: includes/class-wpgeo-settings.php:157
+msgid "Robots.txt"
+msgstr "Robots.txt"
+
+#: includes/class-wpgeo-llms-txt.php:272
+msgid "llms.txt regenerated successfully."
+msgstr "llms.txt erfolgreich neu generiert."
+
+#: includes/class-wpgeo-llms-txt.php:274
+msgid "llms.txt will be served dynamically (file write failed)."
+msgstr "llms.txt wird dynamisch ausgeliefert (Dateischreibfehler)."
+
+#: includes/class-wpgeo-llms-txt.php:287
+msgid "Arvo GEO — llms.txt"
+msgstr "Arvo GEO — llms.txt"
+
+#: includes/class-wpgeo-llms-txt.php:290
+msgid "Status:"
+msgstr "Status:"
+
+#: includes/class-wpgeo-llms-txt.php:292
+msgid "Static file active"
+msgstr "Statische Datei aktiv"
+
+#: includes/class-wpgeo-llms-txt.php:294
+msgid "Served dynamically (file write permissions issue)"
+msgstr "Dynamisch ausgeliefert (Dateiberechtigungsproblem)"
+
+#: includes/class-wpgeo-llms-txt.php:296
+msgid "Not generated yet"
+msgstr "Noch nicht generiert"
+
+#: includes/class-wpgeo-llms-txt.php:299
+msgid "URL:"
+msgstr "URL:"
+
+#: includes/class-wpgeo-llms-txt.php:303
+msgid "Preview"
+msgstr "Vorschau"
+
+#: includes/class-wpgeo-llms-txt.php:308
+msgid "Regenerate llms.txt"
+msgstr "llms.txt neu generieren"
+
+#: includes/class-wpgeo-metabox.php:40 includes/class-wpgeo-settings.php:114
+#: includes/class-wpgeo-settings.php:115
+msgid "Arvo GEO"
+msgstr "Arvo GEO"
+
+#: includes/class-wpgeo-metabox.php:71
+msgid "Auto-detect"
+msgstr "Automatisch erkennen"
+
+#: includes/class-wpgeo-metabox.php:72
+msgid "Article"
+msgstr "Artikel"
+
+#: includes/class-wpgeo-metabox.php:73 includes/class-wpgeo-metabox.php:169
+msgid "FAQ"
+msgstr "FAQ"
+
+#: includes/class-wpgeo-metabox.php:74
+msgid "How-To"
+msgstr "How-To"
+
+#: includes/class-wpgeo-metabox.php:75
+msgid "Guide"
+msgstr "Anleitung"
+
+#: includes/class-wpgeo-metabox.php:76
+msgid "Tutorial"
+msgstr "Tutorial"
+
+#: includes/class-wpgeo-metabox.php:77
+msgid "Review"
+msgstr "Bewertung"
+
+#: includes/class-wpgeo-metabox.php:78
+msgid "Comparison"
+msgstr "Vergleich"
+
+#: includes/class-wpgeo-metabox.php:79
+msgid "Case Study"
+msgstr "Fallstudie"
+
+#: includes/class-wpgeo-metabox.php:80
+msgid "Opinion"
+msgstr "Meinung"
+
+#: includes/class-wpgeo-metabox.php:81
+msgid "News"
+msgstr "Nachrichten"
+
+#: includes/class-wpgeo-metabox.php:93
+#, php-format
+msgid "GEO Score: %d"
+msgstr "GEO Score: %d"
+
+#: includes/class-wpgeo-metabox.php:107 includes/class-wpgeo-settings.php:72
+msgid "Content length"
+msgstr "Inhaltslänge"
+
+#: includes/class-wpgeo-metabox.php:108 includes/class-wpgeo-settings.php:73
+msgid "Heading structure"
+msgstr "Überschriftenstruktur"
+
+#: includes/class-wpgeo-metabox.php:109 includes/class-wpgeo-settings.php:74
+msgid "Q&A format"
+msgstr "Frage-Antwort-Format"
+
+#: includes/class-wpgeo-metabox.php:110 includes/class-wpgeo-settings.php:75
+msgid "Structured lists"
+msgstr "Strukturierte Listen"
+
+#: includes/class-wpgeo-metabox.php:111 includes/class-wpgeo-settings.php:76
+msgid "Data & statistics"
+msgstr "Daten und Statistiken"
+
+#: includes/class-wpgeo-metabox.php:112 includes/class-wpgeo-settings.php:77
+msgid "Sources & citations"
+msgstr "Quellen und Zitate"
+
+#: includes/class-wpgeo-metabox.php:113 includes/class-wpgeo-settings.php:78
+msgid "AI summary"
+msgstr "AI-Zusammenfassung"
+
+#: includes/class-wpgeo-metabox.php:114 includes/class-wpgeo-settings.php:79
+msgid "GEO keywords"
+msgstr "GEO-Schlüsselwörter"
+
+#: includes/class-wpgeo-metabox.php:115 includes/class-wpgeo-settings.php:80
+msgid "Citation name"
+msgstr "Zitationsname"
+
+#: includes/class-wpgeo-metabox.php:116 includes/class-wpgeo-settings.php:81
+msgid "Quotable content"
+msgstr "Zitierbarer Inhalt"
+
+#: includes/class-wpgeo-metabox.php:117 includes/class-wpgeo-settings.php:82
+msgid "Recent modification"
+msgstr "Kürzliche Änderung"
+
+#: includes/class-wpgeo-metabox.php:133 includes/class-wpgeo-settings.php:71
+msgid "Re-analyze"
+msgstr "Erneut analysieren"
+
+#: includes/class-wpgeo-metabox.php:136
+msgid "Generate with AI"
+msgstr "Mit AI generieren"
+
+#: includes/class-wpgeo-metabox.php:143
+msgid "Content Type"
+msgstr "Inhaltstyp"
+
+#: includes/class-wpgeo-metabox.php:152
+msgid "AI Summary"
+msgstr "AI-Zusammenfassung"
+
+#: includes/class-wpgeo-metabox.php:154
+msgid "Max 200 characters"
+msgstr "Maximal 200 Zeichen"
+
+#: includes/class-wpgeo-metabox.php:158
+msgid "GEO Keywords"
+msgstr "GEO-Schlüsselwörter"
+
+#: includes/class-wpgeo-metabox.php:163
+msgid "Citation Name"
+msgstr "Zitationsname"
+
+#: includes/class-wpgeo-metabox.php:165
+msgid "How AI should cite this content"
+msgstr "Wie AI diesen Inhalt zitieren soll"
+
+#: includes/class-wpgeo-metabox.php:173
+msgid "Question"
+msgstr "Frage"
+
+#: includes/class-wpgeo-metabox.php:174
+msgid "Answer"
+msgstr "Antwort"
+
+#: includes/class-wpgeo-metabox.php:175
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/class-wpgeo-metabox.php:180
+msgid "Add FAQ"
+msgstr "FAQ hinzufügen"
+
+#: includes/class-wpgeo-metabox.php:187
+msgid "Exclude from llms.txt"
+msgstr "Von llms.txt ausschließen"
+
+#: includes/class-wpgeo-metabox.php:195
+msgid "AI Access"
+msgstr "AI-Zugriff"
+
+#: includes/class-wpgeo-metabox.php:197
+msgid "Default (use site rules)"
+msgstr "Standard (Website-Regeln verwenden)"
+
+#: includes/class-wpgeo-metabox.php:204
+msgid "Training = model training crawlers. Search = AI search engine crawlers."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:153
+msgid "Arvo GEO Setup"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:154
+msgid "Setup"
+msgstr "Einrichtung"
+
+#: includes/class-wpgeo-onboarding.php:190
+msgid "Blog"
+msgstr "Blog"
+
+#: includes/class-wpgeo-onboarding.php:191
+msgid "Business"
+msgstr "Unternehmen"
+
+#: includes/class-wpgeo-onboarding.php:192
+msgid "E-Commerce"
+msgstr "E-Commerce"
+
+#: includes/class-wpgeo-onboarding.php:193
+msgid "Education"
+msgstr "Bildung"
+
+#: includes/class-wpgeo-onboarding.php:194
+msgid "Finance"
+msgstr "Finanzen"
+
+#: includes/class-wpgeo-onboarding.php:195
+msgid "Government"
+msgstr "Regierung"
+
+#: includes/class-wpgeo-onboarding.php:196
+msgid "Health"
+msgstr "Gesundheit"
+
+#: includes/class-wpgeo-onboarding.php:197
+msgid "Legal"
+msgstr "Recht"
+
+#: includes/class-wpgeo-onboarding.php:198
+msgid "Nonprofit"
+msgstr "Gemeinnützig"
+
+#: includes/class-wpgeo-onboarding.php:199
+msgid "Portfolio"
+msgstr "Portfolio"
+
+#: includes/class-wpgeo-onboarding.php:200
+msgid "SaaS"
+msgstr "SaaS"
+
+#: includes/class-wpgeo-onboarding.php:201
+msgid "Travel"
+msgstr "Reisen"
+
+#: includes/class-wpgeo-onboarding.php:202
+msgid "Other"
+msgstr "Sonstige"
+
+#: includes/class-wpgeo-onboarding.php:307
+msgid "Welcome to Arvo GEO"
+msgstr "Willkommen bei Arvo GEO"
+
+#: includes/class-wpgeo-onboarding.php:308
+msgid "Optimize your site for AI search engines in 2 minutes."
+msgstr "Optimieren Sie Ihre Website für AI-Suchmaschinen in 2 Minuten."
+
+#: includes/class-wpgeo-onboarding.php:311
+msgid "detected — zero conflicts guaranteed"
+msgstr "erkannt — null Konflikte garantiert"
+
+#: includes/class-wpgeo-onboarding.php:314
+msgid "WooCommerce detected — product optimization enabled"
+msgstr "WooCommerce erkannt — Produktoptimierung aktiviert"
+
+#: includes/class-wpgeo-onboarding.php:318
+#, php-format
+msgid "%d published posts ready to optimize"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:321
+msgid "What best describes your site?"
+msgstr "Was beschreibt Ihre Website am besten?"
+
+#: includes/class-wpgeo-onboarding.php:330
+#: includes/class-wpgeo-onboarding.php:411
+msgid "Continue"
+msgstr "Weiter"
+
+#: includes/class-wpgeo-onboarding.php:341
+msgid "Choose your setup mode"
+msgstr "Wählen Sie Ihren Einrichtungsmodus"
+
+#: includes/class-wpgeo-onboarding.php:342
+msgid "You can always change these settings later."
+msgstr "Sie können diese Einstellungen jederzeit ändern."
+
+#: includes/class-wpgeo-onboarding.php:347
+msgid "Simple"
+msgstr "Einfach"
+
+#: includes/class-wpgeo-onboarding.php:348
+msgid "Optimized for your site category. Best for most sites."
+msgstr "Optimiert für Ihre Website-Kategorie. Ideal für die meisten Websites."
+
+#: includes/class-wpgeo-onboarding.php:352
+msgid "Expert"
+msgstr "Experte"
+
+#: includes/class-wpgeo-onboarding.php:353
+msgid "Choose which modules to enable. For advanced users."
+msgstr "Wählen Sie die zu aktivierenden Module. Für fortgeschrittene Benutzer."
+
+#: includes/class-wpgeo-onboarding.php:367
+msgid "AI Crawler Tracker"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:368
+msgid "Monitor which AI bots visit your site"
+msgstr "Überwachen Sie, welche AI-Bots Ihre Website besuchen"
+
+#: includes/class-wpgeo-onboarding.php:374
+#: includes/class-wpgeo-settings.php:410
+msgid "Schema JSON-LD"
+msgstr "Schema JSON-LD"
+
+#: includes/class-wpgeo-onboarding.php:375
+#: includes/class-wpgeo-settings.php:411
+msgid "Generate AI-optimized structured data"
+msgstr "AI-optimierte strukturierte Daten generieren"
+
+#: includes/class-wpgeo-onboarding.php:381
+#: includes/class-wpgeo-settings.php:418
+msgid "AI Meta Tags"
+msgstr "AI-Meta-Tags"
+
+#: includes/class-wpgeo-onboarding.php:382
+msgid "Add ai-* meta tags for AI comprehension"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:388
+msgid "llms.txt Generator"
+msgstr "llms.txt-Generator"
+
+#: includes/class-wpgeo-onboarding.php:389
+msgid "Help AI understand your site structure"
+msgstr "Helfen Sie der AI, Ihre Website-Struktur zu verstehen"
+
+#: includes/class-wpgeo-onboarding.php:395
+msgid "GEO Content Analysis"
+msgstr "GEO-Inhaltsanalyse"
+
+#: includes/class-wpgeo-onboarding.php:396
+msgid "Score content AI readiness in the editor"
+msgstr "Bewerten Sie die AI-Bereitschaft von Inhalten im Editor"
+
+#: includes/class-wpgeo-onboarding.php:402
+msgid "Robots.txt Suggestions"
+msgstr "Robots.txt-Vorschläge"
+
+#: includes/class-wpgeo-onboarding.php:403
+msgid "Get AI crawler rules for robots.txt"
+msgstr "AI-Crawler-Regeln für robots.txt erhalten"
+
+#: includes/class-wpgeo-onboarding.php:410
+#: includes/class-wpgeo-onboarding.php:458
+msgid "Back"
+msgstr "Zurück"
+
+#: includes/class-wpgeo-onboarding.php:422
+msgid "Connect AI Generation (Optional)"
+msgstr "AI-Generierung verbinden (Optional)"
+
+#: includes/class-wpgeo-onboarding.php:424
+msgid ""
+"An OpenRouter API key enables AI-powered content suggestions. You can skip "
+"this and add it later in Settings."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:429
+#: includes/class-wpgeo-settings.php:625
+msgid "How to get a free API key:"
+msgstr "So erhalten Sie einen kostenlosen API-Schlüssel:"
+
+#: includes/class-wpgeo-onboarding.php:433
+#: includes/class-wpgeo-settings.php:629
+#, php-format
+msgid "Go to %s and create a free account"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:436
+#: includes/class-wpgeo-settings.php:632
+msgid "Click \"Keys\" in the left sidebar"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:437
+#: includes/class-wpgeo-settings.php:633
+msgid "Click \"Create Key\", give it a name (e.g. \"Arvo GEO\")"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:438
+msgid "Copy the key (starts with sk-or-v1-) and paste it below"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:441
+msgid ""
+"Free tier includes limited usage of many AI models. Your key is encrypted "
+"and never leaves your server."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:448
+#: includes/class-wpgeo-settings.php:651
+msgid "OpenRouter API Key"
+msgstr "OpenRouter-API-Schlüssel"
+
+#: includes/class-wpgeo-onboarding.php:460
+msgid "Skip"
+msgstr "Überspringen"
+
+#: includes/class-wpgeo-onboarding.php:461
+msgid "Save & Continue"
+msgstr "Speichern & Weiter"
+
+#: includes/class-wpgeo-onboarding.php:473
+msgid "You're all set!"
+msgstr "Alles eingerichtet!"
+
+#: includes/class-wpgeo-onboarding.php:474
+msgid "Arvo GEO is now optimizing your site for AI search engines."
+msgstr "Arvo GEO optimiert jetzt Ihre Website für AI-Suchmaschinen."
+
+#: includes/class-wpgeo-onboarding.php:476
+msgid "Go to Dashboard"
+msgstr "Zum Dashboard"
+
+#: includes/class-wpgeo-onboarding.php:477
+#: includes/class-wpgeo-settings.php:176 includes/class-wpgeo-settings.php:177
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-wpgeo-onboarding.php:496
+msgid "All AI crawlers allowed"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:496
+msgid "Training crawlers blocked by default"
+msgstr "Trainings-Crawler standardmäßig blockiert"
+
+#: includes/class-wpgeo-onboarding.php:497
+msgid "Auto-modify robots.txt enabled"
+msgstr "Automatische robots.txt-Änderung aktiviert"
+
+#: includes/class-wpgeo-onboarding.php:499
+#, php-format
+msgid "Entity type: %s"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:501
+#, php-format
+msgid "llms.txt: up to %d URLs"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:502
+msgid "Content analysis: off (not needed for this type)"
+msgstr "Inhaltsanalyse: aus (für diesen Typ nicht erforderlich)"
+
+#: includes/class-wpgeo-onboarding.php:537
+msgid "Settings optimized for your category:"
+msgstr "Einstellungen für Ihre Kategorie optimiert:"
+
+#: includes/class-wpgeo-onboarding.php:607
+msgid "Valid key format"
+msgstr "Gültiges Schlüsselformat"
+
+#: includes/class-wpgeo-onboarding.php:610
+#: includes/class-wpgeo-onboarding.php:632
+msgid "Key should start with sk-or-v1- followed by 64 characters"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:626
+msgid "Please enter your API key, or click Skip to continue without one."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:98
+msgid ""
+"A physical robots.txt file exists in your site root. WordPress cannot "
+"dynamically modify it. To enable automatic AI crawler rules, delete the "
+"physical file and let WordPress manage robots.txt."
+msgstr ""
+"Eine physische robots.txt-Datei existiert im Stammverzeichnis deiner "
+"Website. WordPress kann diese nicht dynamisch ändern. Um automatische AI-"
+"Crawler-Regeln zu aktivieren, lösche die physische Datei und lass WordPress "
+"robots.txt verwalten."
+
+#: includes/class-wpgeo-robots.php:136
+msgid "AI Crawler settings saved."
+msgstr "AI-Crawler-Einstellungen gespeichert."
+
+#: includes/class-wpgeo-robots.php:173
+msgid "Arvo GEO — Robots.txt"
+msgstr "Arvo GEO — Robots.txt"
+
+#: includes/class-wpgeo-robots.php:179
+msgid "Auto-Apply to Robots.txt"
+msgstr "Automatisch auf Robots.txt anwenden"
+
+#: includes/class-wpgeo-robots.php:182
+msgid "Automatically inject AI crawler rules into your WordPress robots.txt"
+msgstr "AI-Crawler-Regeln automatisch in Ihre WordPress robots.txt einfügen"
+
+#: includes/class-wpgeo-robots.php:187
+msgid ""
+"A physical robots.txt file exists in your site root. WordPress cannot filter "
+"it — auto-apply only works with the virtual robots.txt. Delete or rename the "
+"physical file to use auto-apply."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:191
+msgid "Crawler Allow/Block Settings"
+msgstr "Crawler Erlauben/Blockieren-Einstellungen"
+
+#: includes/class-wpgeo-robots.php:192
+msgid "Choose which AI crawlers to allow or block."
+msgstr "Wählen Sie, welche AI-Crawler zugelassen oder blockiert werden."
+
+#: includes/class-wpgeo-robots.php:200 includes/class-wpgeo-settings.php:512
+#: includes/class-wpgeo-settings.php:748
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-wpgeo-robots.php:223
+msgid "Save Crawler Settings"
+msgstr "Crawler-Einstellungen speichern"
+
+#: includes/class-wpgeo-robots.php:228
+msgid "Robots.txt Preview"
+msgstr "Robots.txt-Vorschau"
+
+#: includes/class-wpgeo-robots.php:230
+msgid "These rules are automatically applied to your robots.txt."
+msgstr "Diese Regeln werden automatisch auf Ihre robots.txt angewendet."
+
+#: includes/class-wpgeo-robots.php:232
+msgid ""
+"Enable \"Auto-Apply\" above to inject these rules automatically, or copy "
+"them manually."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:239
+msgid "Copy to Clipboard"
+msgstr "In Zwischenablage kopieren"
+
+#: includes/class-wpgeo-robots.php:242
+msgid "Copied!"
+msgstr "Kopiert!"
+
+#: includes/class-wpgeo-settings.php:126 includes/class-wpgeo-settings.php:127
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/class-wpgeo-settings.php:136 includes/class-wpgeo-settings.php:137
+msgid "AI Access Control"
+msgstr "AI-Zugriffskontrolle"
+
+#: includes/class-wpgeo-settings.php:146 includes/class-wpgeo-settings.php:147
+#: includes/class-wpgeo-settings.php:414
+msgid "llms.txt"
+msgstr "llms.txt"
+
+#: includes/class-wpgeo-settings.php:166 includes/class-wpgeo-settings.php:167
+msgid "Content AI"
+msgstr "Content AI"
+
+#: includes/class-wpgeo-settings.php:332
+msgid "AI settings saved."
+msgstr "AI-Einstellungen gespeichert."
+
+#: includes/class-wpgeo-settings.php:390
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: includes/class-wpgeo-settings.php:402
+msgid "Arvo GEO — Settings"
+msgstr "Arvo GEO — Einstellungen"
+
+#: includes/class-wpgeo-settings.php:407
+msgid "Module Toggles"
+msgstr "Modul-Schalter"
+
+#: includes/class-wpgeo-settings.php:415
+msgid "Auto-generate /llms.txt file"
+msgstr "/llms.txt-Datei automatisch generieren"
+
+#: includes/class-wpgeo-settings.php:419
+msgid "Inject ai-* meta tags"
+msgstr "ai-*-Meta-Tags einfügen"
+
+#: includes/class-wpgeo-settings.php:422
+msgid "Robots.txt Hints"
+msgstr "Robots.txt-Hinweise"
+
+#: includes/class-wpgeo-settings.php:423
+msgid "Show AI crawler rules suggestions"
+msgstr "AI-Crawler-Regelvorschläge anzeigen"
+
+#: includes/class-wpgeo-settings.php:426
+msgid "Auto-Modify robots.txt"
+msgstr "Robots.txt automatisch ändern"
+
+#: includes/class-wpgeo-settings.php:428
+msgid "Automatically add AI crawler rules to robots.txt"
+msgstr "AI-Crawler-Regeln automatisch zu robots.txt hinzufügen"
+
+#: includes/class-wpgeo-settings.php:429
+msgid ""
+"Uses the WordPress robots_txt filter. Does not work if a physical robots.txt "
+"file exists."
+msgstr ""
+"Verwendet den WordPress robots_txt-Filter. Funktioniert nicht, wenn eine "
+"physische robots.txt-Datei existiert."
+
+#: includes/class-wpgeo-settings.php:433
+msgid "Content Analysis"
+msgstr "Inhaltsanalyse"
+
+#: includes/class-wpgeo-settings.php:434
+msgid "GEO scoring in post editor"
+msgstr "GEO-Bewertung im Beitragseditor"
+
+#: includes/class-wpgeo-settings.php:437
+msgid "Crawler Tracker"
+msgstr "Crawler-Tracker"
+
+#: includes/class-wpgeo-settings.php:438
+msgid "Track AI crawler visits"
+msgstr "AI-Crawler-Besuche verfolgen"
+
+#: includes/class-wpgeo-settings.php:441
+msgid "Freshness Signal"
+msgstr "Aktualitätssignal"
+
+#: includes/class-wpgeo-settings.php:442
+msgid "Include modification date signals"
+msgstr "Änderungsdatum-Signale einbeziehen"
+
+#: includes/class-wpgeo-settings.php:446
+msgid "Site Identity"
+msgstr "Website-Identität"
+
+#: includes/class-wpgeo-settings.php:449
+msgid "AI Site Description"
+msgstr "AI-Webseitenbeschreibung"
+
+#: includes/class-wpgeo-settings.php:452
+msgid "A concise description of your site for AI crawlers (1-2 sentences)."
+msgstr "Eine kurze Beschreibung deiner Website für AI-Crawler (1-2 Sätze)."
+
+#: includes/class-wpgeo-settings.php:456
+msgid "Entity Type"
+msgstr "Entitätstyp"
+
+#: includes/class-wpgeo-settings.php:467
+msgid "llms.txt Configuration"
+msgstr "llms.txt-Konfiguration"
+
+#: includes/class-wpgeo-settings.php:470
+msgid "Max URLs"
+msgstr "Max. URLs"
+
+#: includes/class-wpgeo-settings.php:473
+msgid "Maximum number of content URLs to include (10-200)."
+msgstr "Maximale Anzahl der einzubeziehenden Inhalts-URLs (10-200)."
+
+#: includes/class-wpgeo-settings.php:477
+msgid "Post Types"
+msgstr "Inhaltstypen"
+
+#: includes/class-wpgeo-settings.php:490
+msgid "Tracker Settings"
+msgstr "Tracker-Einstellungen"
+
+#: includes/class-wpgeo-settings.php:493
+msgid "Raw Log Retention"
+msgstr "Aufbewahrung der Roh-Logs"
+
+#: includes/class-wpgeo-settings.php:496
+msgid "days"
+msgstr "Tage"
+
+#: includes/class-wpgeo-settings.php:497
+msgid "Raw crawler log entries older than this will be automatically purged."
+msgstr ""
+"Roh-Crawler-Logeinträge, die älter als dieser Zeitraum sind, werden "
+"automatisch gelöscht."
+
+#: includes/class-wpgeo-settings.php:502
+msgid "Save Settings"
+msgstr "Einstellungen speichern"
+
+#: includes/class-wpgeo-settings.php:506
+msgid "Scheduling Health"
+msgstr "Planungsstatus"
+
+#: includes/class-wpgeo-settings.php:510
+msgid "Task"
+msgstr "Aufgabe"
+
+#: includes/class-wpgeo-settings.php:511
+msgid "Last Run"
+msgstr "Letzter Lauf"
+
+#: includes/class-wpgeo-settings.php:519
+msgid "Daily Maintenance"
+msgstr "Tägliche Wartung"
+
+#: includes/class-wpgeo-settings.php:536
+msgid "Never"
+msgstr "Nie"
+
+#: includes/class-wpgeo-settings.php:541
+msgid "Pending"
+msgstr "Ausstehend"
+
+#: includes/class-wpgeo-settings.php:543
+msgid "Overdue"
+msgstr "Überfällig"
+
+#: includes/class-wpgeo-settings.php:545
+msgid "OK"
+msgstr "OK"
+
+#: includes/class-wpgeo-settings.php:572
+msgid "Database Usage"
+msgstr "Datenbanknutzung"
+
+#: includes/class-wpgeo-settings.php:575
+msgid "Raw Crawler Log"
+msgstr "Roh-Crawler-Log"
+
+#: includes/class-wpgeo-settings.php:575 includes/class-wpgeo-settings.php:576
+#: includes/class-wpgeo-settings.php:577
+msgid "rows"
+msgstr "Zeilen"
+
+#: includes/class-wpgeo-settings.php:576
+msgid "Daily Aggregates"
+msgstr "Tägliche Aggregate"
+
+#: includes/class-wpgeo-settings.php:577
+msgid "AI Referrals"
+msgstr "AI-Referrals"
+
+#: includes/class-wpgeo-settings.php:578
+msgid "Total Size"
+msgstr "Gesamtgröße"
+
+#: includes/class-wpgeo-settings.php:582
+msgid "Raw log exceeds 500K rows. Auto-retention has reduced to 30 days."
+msgstr ""
+"Das Roh-Log überschreitet 500K Zeilen. Die automatische Aufbewahrung wurde "
+"auf 30 Tage reduziert."
+
+#: includes/class-wpgeo-settings.php:605
+msgid "Arvo GEO — Content AI"
+msgstr "Arvo GEO — Content AI"
+
+#: includes/class-wpgeo-settings.php:610
+msgid "API Calls Today"
+msgstr "API-Aufrufe heute"
+
+#: includes/class-wpgeo-settings.php:616
+msgid ""
+"When you use Content AI, your post content is sent to OpenRouter's API for "
+"processing. No data is sent without your explicit action (clicking "
+"\"Generate\" or triggering bulk generation)."
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:634
+msgid "Copy the key (starts with sk-or-v1-) and paste it in the field below"
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:637
+msgid ""
+"Free tier includes limited usage of many AI models. Your key is encrypted "
+"with AES-256-CBC and never leaves your server."
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:657
+msgid "Key saved and encrypted. Enter a new value to replace."
+msgstr "Schlüssel gespeichert und verschlüsselt. Geben Sie einen neuen Wert ein, um ihn zu ersetzen."
+
+#: includes/class-wpgeo-settings.php:659
+msgid "Get a free key at openrouter.ai/keys — stored encrypted."
+msgstr ""
+"Kostenlos einen Schlüssel auf openrouter.ai/keys erhalten — verschlüsselt "
+"gespeichert."
+
+#: includes/class-wpgeo-settings.php:664
+msgid "AI Model"
+msgstr "AI-Modell"
+
+#: includes/class-wpgeo-settings.php:676
+msgid "Auto-Generate on Save"
+msgstr "Beim Speichern automatisch generieren"
+
+#: includes/class-wpgeo-settings.php:678
+msgid "Generate AI content when a post is published (if fields are empty)"
+msgstr ""
+"AI-Inhalt generieren, wenn ein Beitrag veröffentlicht wird (falls Felder "
+"leer sind)"
+
+#: includes/class-wpgeo-settings.php:682
+msgid "Generate"
+msgstr "Generieren"
+
+#: includes/class-wpgeo-settings.php:684
+msgid "AI Summary (for ai-summary meta tag)"
+msgstr "AI-Zusammenfassung (für ai-summary-Meta-Tag)"
+
+#: includes/class-wpgeo-settings.php:685
+msgid "FAQ (for FAQPage schema)"
+msgstr "FAQ (für FAQPage-Schema)"
+
+#: includes/class-wpgeo-settings.php:686
+msgid "Keywords (for ai-keywords meta tag)"
+msgstr "Schlüsselwörter (für ai-keywords-Meta-Tag)"
+
+#: includes/class-wpgeo-settings.php:690
+msgid "API Delay (seconds)"
+msgstr "API-Verzögerung (Sekunden)"
+
+#: includes/class-wpgeo-settings.php:693
+msgid ""
+"Seconds between API calls during bulk generation. Increase if you hit rate "
+"limits."
+msgstr ""
+"Sekunden zwischen API-Aufrufen bei der Massengenerierung. Erhöhe den Wert, "
+"wenn du Ratenlimits erreichst."
+
+#: includes/class-wpgeo-settings.php:697
+msgid "Save AI Settings"
+msgstr "AI-Einstellungen speichern"
+
+#: includes/class-wpgeo-settings.php:702
+msgid "Bulk Generation"
+msgstr "Massengenerierung"
+
+#: includes/class-wpgeo-settings.php:703
+msgid ""
+"Generate AI content for existing posts that are missing summaries, FAQ, or "
+"keywords."
+msgstr ""
+"AI-Inhalt für bestehende Beiträge generieren, denen Zusammenfassungen, FAQ "
+"oder Schlüsselwörter fehlen."
+
+#: includes/class-wpgeo-settings.php:710
+msgid "Posts"
+msgstr "Beiträge"
+
+#: includes/class-wpgeo-settings.php:711
+msgid "Pages"
+msgstr "Seiten"
+
+#: includes/class-wpgeo-settings.php:713
+#: includes/class-wpgeo-woocommerce.php:233
+msgid "Products"
+msgstr "Produkte"
+
+#: includes/class-wpgeo-settings.php:720
+msgid "Only posts without existing data"
+msgstr "Nur Beiträge ohne vorhandene Daten"
+
+#: includes/class-wpgeo-settings.php:723
+msgid "Start Bulk Generation"
+msgstr "Massengenerierung starten"
+
+#: includes/class-wpgeo-settings.php:724
+msgid "Stop"
+msgstr "Stoppen"
+
+#: includes/class-wpgeo-settings.php:742
+msgid "Recent Generations"
+msgstr "Letzte Generierungen"
+
+#: includes/class-wpgeo-settings.php:746
+msgid "Post"
+msgstr "Beitrag"
+
+#: includes/class-wpgeo-settings.php:749
+msgid "Time"
+msgstr "Zeit"
+
+#: includes/class-wpgeo-tracker.php:547
+#, php-format
+msgid "%1$d new AI crawler detected (%2$s). %3$sConfigure access%4$s"
+msgid_plural "%1$d new AI crawlers detected (%2$s). %3$sConfigure access%4$s"
+msgstr[0] "%1$d neuer AI-Crawler erkannt (%2$s). %3$sZugriff konfigurieren%4$s"
+msgstr[1] "%1$d neue AI-Crawler erkannt (%2$s). %3$sZugriff konfigurieren%4$s"
+
+#~ msgid "AI rules"
+#~ msgstr "AI-Regeln"
+
+#~ msgid "Active"
+#~ msgstr "Aktiv"
+
+#~ msgid "Arvo GEO — AI Crawlers"
+#~ msgstr "Arvo GEO — AI-Crawler"
+
+#~ msgid "Arvo GEO — Overview"
+#~ msgstr "Arvo GEO — Übersicht"
+
+#~ msgid ""
+#~ "Choose which AI crawlers to allow or block. This generates robots.txt "
+#~ "suggestions below."
+#~ msgstr ""
+#~ "Wähle aus, welche AI-Crawler erlaubt oder blockiert werden sollen. Dies "
+#~ "erzeugt robots.txt-Vorschläge unten."
+
+#~ msgid "Company Market Share"
+#~ msgstr "Marktanteil nach Unternehmen"
+
+#~ msgid "Configure"
+#~ msgstr "Konfigurieren"
+
+#~ msgid ""
+#~ "Copy and paste these rules into your robots.txt file. Arvo GEO does not "
+#~ "modify robots.txt automatically."
+#~ msgstr ""
+#~ "Kopiere diese Regeln und füge sie in deine robots.txt-Datei ein. Arvo GEO "
+#~ "ändert robots.txt nicht automatisch."
+
+#~ msgid "Crawler Frequency"
+#~ msgstr "Crawler-Häufigkeit"
+
+#~ msgid "Disabled"
+#~ msgstr "Deaktiviert"
+
+#~ msgid "Fix"
+#~ msgstr "Beheben"
+
+#~ msgid "For reliable scheduling, set up a real system cron:"
+#~ msgstr "Für zuverlässige Planung richte einen echten System-Cron ein:"
+
+#~ msgid "Freshness Impact"
+#~ msgstr "Auswirkung der Aktualität"
+
+#~ msgid "GEO Overview"
+#~ msgstr "GEO-Übersicht"
+
+#~ msgid "GEO Score vs Crawls"
+#~ msgstr "GEO Score vs. Crawls"
+
+#~ msgid "Key saved (enter new to replace)"
+#~ msgstr "Schlüssel gespeichert (neuen eingeben zum Ersetzen)"
+
+#~ msgid "Least Crawled Content"
+#~ msgstr "Am seltensten gecrawlte Inhalte"
+
+#~ msgid "Manage"
+#~ msgstr "Verwalten"
+
+#~ msgid "Most Crawled Content"
+#~ msgstr "Am häufigsten gecrawlte Inhalte"
+
+#~ msgid ""
+#~ "No AI crawler visits recorded yet. They will appear here once detected."
+#~ msgstr ""
+#~ "Noch keine AI-Crawler-Besuche aufgezeichnet. Sie erscheinen hier, sobald "
+#~ "sie erkannt werden."
+
+#~ msgid "No posts found. Create content and GEO scores will appear here."
+#~ msgstr ""
+#~ "Keine Beiträge gefunden. Erstelle Inhalte und GEO-Scores werden hier "
+#~ "angezeigt."
+
+#~ msgid "Optimize"
+#~ msgstr "Optimieren"
+
+#~ msgid "Recent AI Activity"
+#~ msgstr "Aktuelle AI-Aktivität"
+
+#~ msgid "Schema"
+#~ msgstr "Schema"
+
+#~ msgid "Score Distribution"
+#~ msgstr "Score-Verteilung"
+
+#~ msgid "Site Checklist"
+#~ msgstr "Website-Checkliste"
+
+#, php-format
+#~ msgid "Site GEO Score: %d"
+#~ msgstr "Website-GEO-Score: %d"
+
+#~ msgid "Title"
+#~ msgstr "Titel"
+
+#~ msgid "View"
+#~ msgstr "Ansehen"
+
+#~ msgid "View Full Dashboard"
+#~ msgstr "Vollständiges Dashboard anzeigen"
+
+#~ msgid "is enabled — using system cron (recommended)."
+#~ msgstr "ist aktiviert — verwendet System-Cron (empfohlen)."
+
+#~ msgid "Blocked Post Types"
+#~ msgstr "Blockierte Inhaltstypen"
+
+#~ msgid "Arvo GEO — Crawler Dashboard"
+#~ msgstr "Arvo GEO — Crawler-Dashboard"
+
+#~ msgid "Industry Benchmarks"
+#~ msgstr "Branchen-Benchmarks"
+
+#~ msgid "Activate Pro Dashboard — Free"
+#~ msgstr "Pro-Dashboard aktivieren — Kostenlos"
+
+#~ msgid ""
+#~ "Unlock all 18 dashboard widgets by sharing anonymous, aggregated crawler "
+#~ "statistics. No personal data, no content, no URLs."
+#~ msgstr ""
+#~ "Schalte alle 18 Dashboard-Widgets frei, indem du anonyme, aggregierte "
+#~ "Crawler-Statistiken teilst. Keine persönlichen Daten, keine Inhalte, "
+#~ "keine URLs."
+
+#~ msgid "Site Category"
+#~ msgstr "Website-Kategorie"
+
+#~ msgid "Select..."
+#~ msgstr "Auswählen..."
+
+#~ msgid "See exactly what we collect"
+#~ msgstr "Genau sehen, was wir erfassen"
+
+#~ msgid "Daily aggregate crawler statistics (which bots, how many visits)"
+#~ msgstr ""
+#~ "Tägliche aggregierte Crawler-Statistiken (welche Bots, wie viele Besuche)"
+
+#~ msgid "Site snapshot (WordPress version, theme, plugins, content counts)"
+#~ msgstr "Website-Snapshot (WordPress-Version, Theme, Plugins, Inhaltsanzahl)"
+
+#~ msgid "Unknown bot user-agent strings"
+#~ msgstr "User-Agent-Strings unbekannter Bots"
+
+#~ msgid "Access control statistics (block rates)"
+#~ msgstr "Zugriffskontroll-Statistiken (Blockierungsraten)"
+
+#~ msgid "AI referral traffic counts"
+#~ msgstr "AI-Referral-Traffic-Zählung"
+
+#~ msgid "NOT collected:"
+#~ msgstr "NICHT erfasst:"
+
+#~ msgid "content, individual URLs, IP addresses, personal data."
+#~ msgstr "Inhalte, einzelne URLs, IP-Adressen, persönliche Daten."
+
+#~ msgid "Activate Pro Dashboard"
+#~ msgstr "Pro-Dashboard aktivieren"
+
+#~ msgid "Not Now"
+#~ msgstr "Nicht jetzt"
+
+#~ msgid "Your site vs. industry average:"
+#~ msgstr "Deine Website vs. Branchendurchschnitt:"
+
+#~ msgid "Metric"
+#~ msgstr "Metrik"
+
+#~ msgid "Your Site"
+#~ msgstr "Deine Website"
+
+#~ msgid "Industry"
+#~ msgstr "Branche"
+
+#~ msgid "Benchmarks will be available after the first data sync."
+#~ msgstr "Benchmarks sind nach der ersten Datensynchronisierung verfügbar."
+
+#~ msgid "Share anonymous crawler stats to unlock all widgets"
+#~ msgstr "Teile anonyme Crawler-Statistiken, um alle Widgets freizuschalten"
+
+#~ msgid "Force Allow"
+#~ msgstr "Erzwungen erlauben"
+
+#~ msgid "Block AI Crawlers"
+#~ msgstr "AI-Crawler blockieren"
+
+#~ msgid "Block Scope"
+#~ msgstr "Blockierungsbereich"
+
+#~ msgid "Block Reason"
+#~ msgstr "Blockierungsgrund"
+
+#~ msgid "Internal note (optional)"
+#~ msgstr "Interne Notiz (optional)"
+
+#~ msgid "AI Crawlers"
+#~ msgstr "AI-Crawler"
+
+#~ msgid "Crawler Dashboard"
+#~ msgstr "Crawler-Dashboard"
+
+#~ msgid "AI Generation"
+#~ msgstr "AI-Generierung"
+
+#~ msgid "Telemetry Send"
+#~ msgstr "Telemetrie-Versand"
+
+#~ msgid "Arvo GEO — AI Content Generation"
+#~ msgstr "Arvo GEO — AI-Inhaltsgenerierung"
+
+#~ msgid "Pro Dashboard activated!"
+#~ msgstr "Pro-Dashboard aktiviert!"
+
+#~ msgid "Telemetry deactivated."
+#~ msgstr "Telemetrie deaktiviert."
+
+#~ msgid "Data deletion requested. Your data will be removed within 72 hours."
+#~ msgstr ""
+#~ "Datenlöschung angefordert. Deine Daten werden innerhalb von 72 Stunden "
+#~ "entfernt."
+
+#~ msgid "Blog / Media"
+#~ msgstr "Blog / Medien"
+
+#~ msgid "Business / Corporate"
+#~ msgstr "Business / Unternehmen"
+
+#~ msgid "E-commerce / Shop"
+#~ msgstr "E-Commerce / Shop"
+
+#~ msgid "Finance / Fintech"
+#~ msgstr "Finanzen / Fintech"
+
+#~ msgid "Government / Public Sector"
+#~ msgstr "Regierung / Öffentlicher Sektor"
+
+#~ msgid "Health / Medical"
+#~ msgstr "Gesundheit / Medizin"
+
+#~ msgid "Nonprofit / NGO"
+#~ msgstr "Gemeinnützig / NGO"
+
+#~ msgid "Portfolio / Personal"
+#~ msgstr "Portfolio / Persönlich"
+
+#~ msgid "SaaS / Technology"
+#~ msgstr "SaaS / Technologie"
+
+#~ msgid "Travel / Hospitality"
+#~ msgstr "Reise / Gastgewerbe"

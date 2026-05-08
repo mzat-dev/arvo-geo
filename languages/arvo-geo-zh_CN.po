@@ -1,0 +1,1768 @@
+# Chinese translations for Arvo GEO package.
+# Copyright (C) 2026 THE Arvo GEO'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Arvo GEO package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Arvo GEO 1.0.0\n"
+"Report-Msgid-Bugs-To: hello@arvogeo.com\n"
+"POT-Creation-Date: 2026-05-08 16:28+0200\n"
+"PO-Revision-Date: 2026-04-18 15:08+0200\n"
+"Last-Translator: Arvo GEO Team\n"
+"Language-Team: none\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: includes/class-wpgeo-access-control.php:438
+msgid "Access control settings saved."
+msgstr "访问控制设置已保存。"
+
+#: includes/class-wpgeo-access-control.php:450
+msgid "Allow All (default)"
+msgstr "全部允许（默认）"
+
+#: includes/class-wpgeo-access-control.php:451
+msgid "Block All AI Crawlers"
+msgstr "阻止所有 AI 爬虫"
+
+#: includes/class-wpgeo-access-control.php:452
+msgid "Selective (block checked crawlers)"
+msgstr "选择性（阻止勾选的爬虫）"
+
+#: includes/class-wpgeo-access-control.php:455
+msgid "403 Forbidden"
+msgstr "403 Forbidden"
+
+#: includes/class-wpgeo-access-control.php:456
+msgid "401 Unauthorized"
+msgstr "401 Unauthorized"
+
+#: includes/class-wpgeo-access-control.php:457
+msgid "Serve page + noai meta tag"
+msgstr "提供页面 + noai 元标签"
+
+#: includes/class-wpgeo-access-control.php:458
+msgid "Serve page + replace content"
+msgstr "提供页面 + 替换内容"
+
+#: includes/class-wpgeo-access-control.php:474
+msgid "Arvo GEO — AI Access Control"
+msgstr "Arvo GEO — AI 访问控制"
+
+#: includes/class-wpgeo-access-control.php:481
+msgid "Understanding AI Crawler Types"
+msgstr "了解AI爬虫类型"
+
+#: includes/class-wpgeo-access-control.php:482
+msgid "Search"
+msgstr "搜索"
+
+#: includes/class-wpgeo-access-control.php:483
+msgid ""
+"Used by AI search engines (ChatGPT search, Perplexity, Amazon) to answer "
+"user queries in real time. Blocking them means your content won't appear in "
+"AI search results."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:485
+msgid "Training"
+msgstr "训练"
+
+#: includes/class-wpgeo-access-control.php:486
+msgid ""
+"Used to download content for AI model training. Blocking them prevents your "
+"content from being used to train future models, but doesn't affect search "
+"visibility."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:488
+msgid "User"
+msgstr "用户"
+
+#: includes/class-wpgeo-access-control.php:489
+msgid ""
+"Triggered when a user explicitly asks an AI to visit a specific URL (e.g. "
+"\"summarize this page\"). Blocking is generally not recommended."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:496
+msgid "Site-Wide Mode"
+msgstr "全站模式"
+
+#: includes/class-wpgeo-access-control.php:499
+msgid "Access Mode"
+msgstr "访问模式"
+
+#: includes/class-wpgeo-access-control.php:510
+msgid "Response Type"
+msgstr "响应类型"
+
+#: includes/class-wpgeo-access-control.php:520
+msgid "Block Message"
+msgstr "阻止消息"
+
+#: includes/class-wpgeo-access-control.php:525
+msgid "Selective Blocking — Crawlers"
+msgstr "选择性阻止 — 爬虫"
+
+#: includes/class-wpgeo-access-control.php:526
+msgid "Used when mode is \"Selective\". Checked crawlers will be blocked."
+msgstr "在\"选择性\"模式下使用。勾选的爬虫将被阻止。"
+
+#: includes/class-wpgeo-access-control.php:531
+msgid "Search Crawlers"
+msgstr "搜索爬虫"
+
+#: includes/class-wpgeo-access-control.php:532
+msgid ""
+"These crawlers fetch your content to answer user queries in AI search "
+"engines. Blocking = invisible in AI search results."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:535
+msgid "Training Crawlers"
+msgstr "训练爬虫"
+
+#: includes/class-wpgeo-access-control.php:536
+msgid ""
+"These crawlers download content to train AI models. Blocking = your content "
+"won't be used for future model training."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:539
+msgid "User Agents"
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:540
+msgid ""
+"Triggered when a user asks an AI to visit a specific URL. Blocking is "
+"generally not recommended."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:566
+msgid "Post Type Access"
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:567
+msgid "Control which crawler types can access each post type."
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:571
+#: includes/class-wpgeo-settings.php:708
+msgid "Post Type"
+msgstr "文章类型"
+
+#: includes/class-wpgeo-access-control.php:572
+msgid "Access"
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:584
+#: includes/class-wpgeo-metabox.php:198
+msgid "Allow All"
+msgstr ""
+
+#: includes/class-wpgeo-access-control.php:585
+#: includes/class-wpgeo-metabox.php:199
+msgid "Block Training Only"
+msgstr "仅阻止训练"
+
+#: includes/class-wpgeo-access-control.php:586
+#: includes/class-wpgeo-metabox.php:200
+msgid "Block Search Only"
+msgstr "仅阻止搜索"
+
+#: includes/class-wpgeo-access-control.php:587
+#: includes/class-wpgeo-metabox.php:201
+msgid "Block All"
+msgstr "全部阻止"
+
+#: includes/class-wpgeo-access-control.php:595
+msgid "URL Pattern Rules"
+msgstr "URL 模式规则"
+
+#: includes/class-wpgeo-access-control.php:596
+msgid "Use * as wildcard. Example: /internal/*, /pricing/*"
+msgstr "使用 * 作为通配符。示例：/internal/*, /pricing/*"
+
+#: includes/class-wpgeo-access-control.php:600
+msgid "Pattern"
+msgstr "模式"
+
+#: includes/class-wpgeo-access-control.php:601
+msgid "Action"
+msgstr "操作"
+
+#: includes/class-wpgeo-access-control.php:602
+msgid "Scope"
+msgstr "范围"
+
+#: includes/class-wpgeo-access-control.php:616
+#: includes/class-wpgeo-robots.php:215
+msgid "Block"
+msgstr "阻止"
+
+#: includes/class-wpgeo-access-control.php:617
+#: includes/class-wpgeo-robots.php:214
+msgid "Allow"
+msgstr "允许"
+
+#: includes/class-wpgeo-access-control.php:622
+msgid "All crawlers"
+msgstr "所有爬虫"
+
+#: includes/class-wpgeo-access-control.php:623
+msgid "Training only"
+msgstr "仅训练"
+
+#: includes/class-wpgeo-access-control.php:624
+msgid "Search only"
+msgstr "仅搜索"
+
+#: includes/class-wpgeo-access-control.php:625
+msgid "User only"
+msgstr "仅用户"
+
+#: includes/class-wpgeo-access-control.php:632
+msgid "+ Add Rule"
+msgstr "+ 添加规则"
+
+#: includes/class-wpgeo-access-control.php:634
+msgid "Save Access Control"
+msgstr "保存访问控制"
+
+#: includes/class-wpgeo-admin-bar.php:80
+#, php-format
+msgid "AI Crawls Today: %d"
+msgstr "今日 AI 抓取次数：%d"
+
+#: includes/class-wpgeo-admin-bar.php:97
+#, php-format
+msgid "Last: %1$s (%2$s ago)"
+msgstr "上次：%1$s（%2$s前）"
+
+#: includes/class-wpgeo-admin-bar.php:106
+msgid "Open Dashboard"
+msgstr "打开仪表盘"
+
+#: includes/class-wpgeo-content-analysis.php:195
+#: includes/class-wpgeo-content-analysis.php:204
+#: includes/class-wpgeo-dashboard.php:907 includes/class-wpgeo-llms-txt.php:267
+msgid "Permission denied."
+msgstr "权限不足。"
+
+#: includes/class-wpgeo-content-analysis.php:200
+msgid "Invalid post ID."
+msgstr "无效的文章 ID。"
+
+#: includes/class-wpgeo-content-analysis.php:223
+msgid "llms.txt file present"
+msgstr "llms.txt 文件已存在"
+
+#: includes/class-wpgeo-content-analysis.php:229
+msgid "Schema JSON-LD active"
+msgstr "Schema JSON-LD 已启用"
+
+#: includes/class-wpgeo-content-analysis.php:235
+msgid "AI meta tags active"
+msgstr "AI 元标签已启用"
+
+#: includes/class-wpgeo-content-analysis.php:241
+msgid "AI site description configured"
+msgstr "AI 站点描述已配置"
+
+#: includes/class-wpgeo-content-analysis.php:247
+msgid "Entity type configured"
+msgstr "实体类型已配置"
+
+#: includes/class-wpgeo-content-analysis.php:254
+msgid "10+ published posts"
+msgstr "10 篇以上已发布文章"
+
+#: includes/class-wpgeo-content-analysis.php:272
+msgid "Content updated within 30 days"
+msgstr "30 天内有更新内容"
+
+#: includes/class-wpgeo-content-analysis.php:286
+msgid "50%+ categories have descriptions"
+msgstr "50% 以上的分类有描述"
+
+#: includes/class-wpgeo-content-analysis.php:300
+msgid "50%+ authors have bios"
+msgstr "50% 以上的作者有简介"
+
+#: includes/class-wpgeo-content-analysis.php:307
+msgid "SEO plugin detected"
+msgstr "检测到 SEO 插件"
+
+#: includes/class-wpgeo-dashboard.php:30 includes/class-wpgeo-dashboard.php:58
+msgid "GEO Score & Status"
+msgstr "GEO评分和状态"
+
+#: includes/class-wpgeo-dashboard.php:31 includes/class-wpgeo-dashboard.php:59
+msgid "KPI Summary"
+msgstr "KPI摘要"
+
+#: includes/class-wpgeo-dashboard.php:32 includes/class-wpgeo-dashboard.php:120
+#: includes/class-wpgeo-dashboard.php:245
+msgid "Crawler Leaderboard"
+msgstr "爬虫排行榜"
+
+#: includes/class-wpgeo-dashboard.php:33 includes/class-wpgeo-dashboard.php:61
+#: includes/class-wpgeo-dashboard.php:289
+msgid "Activity Feed"
+msgstr "活动动态"
+
+#: includes/class-wpgeo-dashboard.php:34 includes/class-wpgeo-dashboard.php:60
+msgid "Posts Needing Optimization"
+msgstr "需要优化的文章"
+
+#: includes/class-wpgeo-dashboard.php:35 includes/class-wpgeo-dashboard.php:80
+msgid "Crawl Volume Timeline"
+msgstr "抓取量时间线"
+
+#: includes/class-wpgeo-dashboard.php:36 includes/class-wpgeo-dashboard.php:121
+msgid "Crawler Type Breakdown"
+msgstr "爬虫类型细分"
+
+#: includes/class-wpgeo-dashboard.php:37 includes/class-wpgeo-dashboard.php:141
+msgid "Content Insights"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:38 includes/class-wpgeo-dashboard.php:81
+msgid "Hourly Activity Heatmap"
+msgstr "每小时活动热力图"
+
+#: includes/class-wpgeo-dashboard.php:39 includes/class-wpgeo-dashboard.php:142
+msgid "Content Type Popularity"
+msgstr "内容类型热度"
+
+#: includes/class-wpgeo-dashboard.php:40 includes/class-wpgeo-dashboard.php:122
+msgid "Unknown Bot Detection"
+msgstr "未知机器人检测"
+
+#: includes/class-wpgeo-dashboard.php:41 includes/class-wpgeo-dashboard.php:100
+msgid "AI Referral Traffic"
+msgstr "AI 引荐流量"
+
+#: includes/class-wpgeo-dashboard.php:42 includes/class-wpgeo-dashboard.php:101
+msgid "Access Control Stats"
+msgstr "访问控制统计"
+
+#: includes/class-wpgeo-dashboard.php:46
+msgid "Arvo GEO — Dashboard"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:53
+msgid "Overview"
+msgstr "概览"
+
+#: includes/class-wpgeo-dashboard.php:75
+msgid "Crawl Activity"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:95
+msgid "Traffic & Access"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:115
+msgid "Crawler Intelligence"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:136
+msgid "Content Performance"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:159
+#, php-format
+msgid "Arvo GEO v%3$s — %1$sContact support%2$s"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:206
+msgid "Total AI Crawls"
+msgstr "AI 抓取总计"
+
+#: includes/class-wpgeo-dashboard.php:210
+#: includes/class-wpgeo-dashboard.php:975
+msgid "Active Crawlers"
+msgstr "活跃爬虫"
+
+#: includes/class-wpgeo-dashboard.php:214
+#: includes/class-wpgeo-dashboard.php:979
+msgid "Pages Discovered"
+msgstr "已发现页面"
+
+#: includes/class-wpgeo-dashboard.php:218
+msgid "Avg/Day"
+msgstr "日均"
+
+#: includes/class-wpgeo-dashboard.php:250 includes/class-wpgeo-robots.php:197
+msgid "Crawler"
+msgstr "爬虫"
+
+#: includes/class-wpgeo-dashboard.php:251 includes/class-wpgeo-robots.php:198
+msgid "Company"
+msgstr "公司"
+
+#: includes/class-wpgeo-dashboard.php:252 includes/class-wpgeo-robots.php:199
+#: includes/class-wpgeo-settings.php:747
+msgid "Type"
+msgstr "类型"
+
+#: includes/class-wpgeo-dashboard.php:253
+#: includes/class-wpgeo-dashboard.php:668
+msgid "Hits"
+msgstr "命中数"
+
+#: includes/class-wpgeo-dashboard.php:265
+msgid "No crawler activity yet. Data appears after AI bots visit your site."
+msgstr "暂无爬虫活动。AI 机器人访问您的站点后数据将显示在此。"
+
+#: includes/class-wpgeo-dashboard.php:298 includes/class-wpgeo-settings.php:534
+msgid "ago"
+msgstr "前"
+
+#: includes/class-wpgeo-dashboard.php:303
+msgid "No activity yet."
+msgstr "暂无活动。"
+
+#: includes/class-wpgeo-dashboard.php:352
+#: includes/class-wpgeo-dashboard.php:393
+#: includes/class-wpgeo-dashboard.php:416
+#: includes/class-wpgeo-dashboard.php:437
+#: includes/class-wpgeo-dashboard.php:486
+#: includes/class-wpgeo-dashboard.php:574
+#: includes/class-wpgeo-dashboard.php:612
+#: includes/class-wpgeo-dashboard.php:636
+#: includes/class-wpgeo-dashboard.php:1093
+#: includes/class-wpgeo-dashboard.php:1125
+#: includes/class-wpgeo-dashboard.php:1148
+#: includes/class-wpgeo-dashboard.php:1170
+#: includes/class-wpgeo-dashboard.php:1216
+#: includes/class-wpgeo-dashboard.php:1292
+#: includes/class-wpgeo-dashboard.php:1320
+#: includes/class-wpgeo-dashboard.php:1342
+msgid "No data yet."
+msgstr "暂无数据。"
+
+#: includes/class-wpgeo-dashboard.php:411
+#: includes/class-wpgeo-dashboard.php:1143
+msgid "crawlers"
+msgstr "爬虫"
+
+#: includes/class-wpgeo-dashboard.php:430
+msgid "Page"
+msgstr "页面"
+
+#: includes/class-wpgeo-dashboard.php:430
+msgid "Crawls"
+msgstr "抓取次数"
+
+#: includes/class-wpgeo-dashboard.php:430
+msgid "Crawlers"
+msgstr "爬虫"
+
+#: includes/class-wpgeo-dashboard.php:458
+msgid "crawls"
+msgstr "次抓取"
+
+#: includes/class-wpgeo-dashboard.php:462
+#: includes/class-wpgeo-dashboard.php:507
+#: includes/class-wpgeo-dashboard.php:1192
+#: includes/class-wpgeo-dashboard.php:1237
+msgid "All content has been crawled!"
+msgstr "所有内容均已被抓取！"
+
+#: includes/class-wpgeo-dashboard.php:474
+#: includes/class-wpgeo-dashboard.php:1204
+msgid "Most Crawled"
+msgstr "爬取最多"
+
+#: includes/class-wpgeo-dashboard.php:489
+#: includes/class-wpgeo-dashboard.php:1219
+msgid "Never Crawled"
+msgstr "从未爬取"
+
+#: includes/class-wpgeo-dashboard.php:604
+#: includes/class-wpgeo-dashboard.php:1312 includes/class-wpgeo-metabox.php:100
+msgid "GEO Score"
+msgstr "GEO 评分"
+
+#: includes/class-wpgeo-dashboard.php:641
+msgid "Freshness impact analysis requires at least 30 days of data."
+msgstr "新鲜度影响分析至少需要 30 天的数据。"
+
+#: includes/class-wpgeo-dashboard.php:652
+#: includes/class-wpgeo-dashboard.php:1357
+msgid "Fresh content crawls"
+msgstr "新内容抓取"
+
+#: includes/class-wpgeo-dashboard.php:653
+#: includes/class-wpgeo-dashboard.php:1358
+msgid "Stale content crawls"
+msgstr "旧内容抓取"
+
+#: includes/class-wpgeo-dashboard.php:668
+msgid "First Seen"
+msgstr "首次发现"
+
+#: includes/class-wpgeo-dashboard.php:676
+#: includes/class-wpgeo-dashboard.php:1380
+msgid "No unknown bots detected."
+msgstr "未检测到未知机器人。"
+
+#: includes/class-wpgeo-dashboard.php:689
+msgid "Source"
+msgstr "来源"
+
+#: includes/class-wpgeo-dashboard.php:689
+msgid "Visits"
+msgstr "访问量"
+
+#: includes/class-wpgeo-dashboard.php:689
+msgid "Avg GEO"
+msgstr "平均 GEO"
+
+#: includes/class-wpgeo-dashboard.php:695
+#: includes/class-wpgeo-dashboard.php:1401
+msgid "No AI referral traffic detected yet."
+msgstr "尚未检测到 AI 引荐流量。"
+
+#: includes/class-wpgeo-dashboard.php:708
+#: includes/class-wpgeo-dashboard.php:1415
+msgid "Mode"
+msgstr "模式"
+
+#: includes/class-wpgeo-dashboard.php:709
+#: includes/class-wpgeo-dashboard.php:1416
+msgid "Blocked"
+msgstr "已阻止"
+
+#: includes/class-wpgeo-dashboard.php:710
+#: includes/class-wpgeo-dashboard.php:1417
+msgid "Block Rate"
+msgstr "阻止率"
+
+#: includes/class-wpgeo-dashboard.php:715
+msgid "Widget data loading..."
+msgstr "小工具数据加载中..."
+
+#: includes/class-wpgeo-dashboard.php:761
+msgid "Global GEO Score"
+msgstr "全局 GEO 评分"
+
+#: includes/class-wpgeo-dashboard.php:806
+msgid "No posts found."
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:858
+msgid "Excellent (70-100)"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:859
+msgid "Good (40-69)"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:860
+msgid "Poor (0-39)"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:971
+msgid "Total Crawls"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:983
+msgid "Avg / Day"
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:1006
+msgid "No crawler data yet."
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:1043
+msgid "No recent activity."
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:1361
+msgid "Requires at least 7 days of data."
+msgstr ""
+
+#: includes/class-wpgeo-dashboard.php:1422
+msgid "No data available."
+msgstr ""
+
+#: includes/class-wpgeo-llms-txt.php:55
+#, php-format
+msgid "Last generated: %s"
+msgstr "上次生成：%s"
+
+#: includes/class-wpgeo-llms-txt.php:71
+msgid "Main Pages"
+msgstr "主要页面"
+
+#: includes/class-wpgeo-llms-txt.php:93
+msgid "Content Categories"
+msgstr "内容分类"
+
+#: includes/class-wpgeo-llms-txt.php:100
+#, php-format
+msgid "%d articles"
+msgstr "%d 篇文章"
+
+#: includes/class-wpgeo-llms-txt.php:131
+msgid "Recent Content"
+msgstr "近期内容"
+
+#: includes/class-wpgeo-llms-txt.php:143
+#, php-format
+msgid "updated: %s"
+msgstr "更新：%s"
+
+#: includes/class-wpgeo-llms-txt.php:153
+msgid "Optional"
+msgstr "可选"
+
+#: includes/class-wpgeo-llms-txt.php:158
+msgid "RSS Feed"
+msgstr "RSS 订阅"
+
+#: includes/class-wpgeo-llms-txt.php:162
+msgid "XML Sitemap"
+msgstr "XML 站点地图"
+
+#: includes/class-wpgeo-llms-txt.php:165 includes/class-wpgeo-settings.php:156
+#: includes/class-wpgeo-settings.php:157
+msgid "Robots.txt"
+msgstr "Robots.txt"
+
+#: includes/class-wpgeo-llms-txt.php:272
+msgid "llms.txt regenerated successfully."
+msgstr "llms.txt 已成功重新生成。"
+
+#: includes/class-wpgeo-llms-txt.php:274
+msgid "llms.txt will be served dynamically (file write failed)."
+msgstr "llms.txt 将以动态方式提供（文件写入失败）。"
+
+#: includes/class-wpgeo-llms-txt.php:287
+msgid "Arvo GEO — llms.txt"
+msgstr "Arvo GEO — llms.txt"
+
+#: includes/class-wpgeo-llms-txt.php:290
+msgid "Status:"
+msgstr "状态："
+
+#: includes/class-wpgeo-llms-txt.php:292
+msgid "Static file active"
+msgstr "静态文件已启用"
+
+#: includes/class-wpgeo-llms-txt.php:294
+msgid "Served dynamically (file write permissions issue)"
+msgstr "动态提供中（文件写入权限问题）"
+
+#: includes/class-wpgeo-llms-txt.php:296
+msgid "Not generated yet"
+msgstr "尚未生成"
+
+#: includes/class-wpgeo-llms-txt.php:299
+msgid "URL:"
+msgstr "URL："
+
+#: includes/class-wpgeo-llms-txt.php:303
+msgid "Preview"
+msgstr "预览"
+
+#: includes/class-wpgeo-llms-txt.php:308
+msgid "Regenerate llms.txt"
+msgstr "重新生成 llms.txt"
+
+#: includes/class-wpgeo-metabox.php:40 includes/class-wpgeo-settings.php:114
+#: includes/class-wpgeo-settings.php:115
+msgid "Arvo GEO"
+msgstr "Arvo GEO"
+
+#: includes/class-wpgeo-metabox.php:71
+msgid "Auto-detect"
+msgstr "自动检测"
+
+#: includes/class-wpgeo-metabox.php:72
+msgid "Article"
+msgstr "文章"
+
+#: includes/class-wpgeo-metabox.php:73 includes/class-wpgeo-metabox.php:169
+msgid "FAQ"
+msgstr "FAQ"
+
+#: includes/class-wpgeo-metabox.php:74
+msgid "How-To"
+msgstr "操作指南"
+
+#: includes/class-wpgeo-metabox.php:75
+msgid "Guide"
+msgstr "指南"
+
+#: includes/class-wpgeo-metabox.php:76
+msgid "Tutorial"
+msgstr "教程"
+
+#: includes/class-wpgeo-metabox.php:77
+msgid "Review"
+msgstr "评测"
+
+#: includes/class-wpgeo-metabox.php:78
+msgid "Comparison"
+msgstr "对比"
+
+#: includes/class-wpgeo-metabox.php:79
+msgid "Case Study"
+msgstr "案例研究"
+
+#: includes/class-wpgeo-metabox.php:80
+msgid "Opinion"
+msgstr "观点"
+
+#: includes/class-wpgeo-metabox.php:81
+msgid "News"
+msgstr "新闻"
+
+#: includes/class-wpgeo-metabox.php:93
+#, php-format
+msgid "GEO Score: %d"
+msgstr "GEO 评分：%d"
+
+#: includes/class-wpgeo-metabox.php:107 includes/class-wpgeo-settings.php:72
+msgid "Content length"
+msgstr "内容长度"
+
+#: includes/class-wpgeo-metabox.php:108 includes/class-wpgeo-settings.php:73
+msgid "Heading structure"
+msgstr "标题结构"
+
+#: includes/class-wpgeo-metabox.php:109 includes/class-wpgeo-settings.php:74
+msgid "Q&A format"
+msgstr "问答格式"
+
+#: includes/class-wpgeo-metabox.php:110 includes/class-wpgeo-settings.php:75
+msgid "Structured lists"
+msgstr "结构化列表"
+
+#: includes/class-wpgeo-metabox.php:111 includes/class-wpgeo-settings.php:76
+msgid "Data & statistics"
+msgstr "数据和统计"
+
+#: includes/class-wpgeo-metabox.php:112 includes/class-wpgeo-settings.php:77
+msgid "Sources & citations"
+msgstr "来源和引用"
+
+#: includes/class-wpgeo-metabox.php:113 includes/class-wpgeo-settings.php:78
+msgid "AI summary"
+msgstr "AI 摘要"
+
+#: includes/class-wpgeo-metabox.php:114 includes/class-wpgeo-settings.php:79
+msgid "GEO keywords"
+msgstr "GEO 关键词"
+
+#: includes/class-wpgeo-metabox.php:115 includes/class-wpgeo-settings.php:80
+msgid "Citation name"
+msgstr "引用名称"
+
+#: includes/class-wpgeo-metabox.php:116 includes/class-wpgeo-settings.php:81
+msgid "Quotable content"
+msgstr "可引用内容"
+
+#: includes/class-wpgeo-metabox.php:117 includes/class-wpgeo-settings.php:82
+msgid "Recent modification"
+msgstr "近期修改"
+
+#: includes/class-wpgeo-metabox.php:133 includes/class-wpgeo-settings.php:71
+msgid "Re-analyze"
+msgstr "重新分析"
+
+#: includes/class-wpgeo-metabox.php:136
+msgid "Generate with AI"
+msgstr "AI生成"
+
+#: includes/class-wpgeo-metabox.php:143
+msgid "Content Type"
+msgstr "内容类型"
+
+#: includes/class-wpgeo-metabox.php:152
+msgid "AI Summary"
+msgstr "AI 摘要"
+
+#: includes/class-wpgeo-metabox.php:154
+msgid "Max 200 characters"
+msgstr "最多 200 个字符"
+
+#: includes/class-wpgeo-metabox.php:158
+msgid "GEO Keywords"
+msgstr "GEO 关键词"
+
+#: includes/class-wpgeo-metabox.php:163
+msgid "Citation Name"
+msgstr "引用名称"
+
+#: includes/class-wpgeo-metabox.php:165
+msgid "How AI should cite this content"
+msgstr "AI 应如何引用此内容"
+
+#: includes/class-wpgeo-metabox.php:173
+msgid "Question"
+msgstr "问题"
+
+#: includes/class-wpgeo-metabox.php:174
+msgid "Answer"
+msgstr "答案"
+
+#: includes/class-wpgeo-metabox.php:175
+msgid "Remove"
+msgstr "删除"
+
+#: includes/class-wpgeo-metabox.php:180
+msgid "Add FAQ"
+msgstr "添加FAQ"
+
+#: includes/class-wpgeo-metabox.php:187
+msgid "Exclude from llms.txt"
+msgstr "从 llms.txt 中排除"
+
+#: includes/class-wpgeo-metabox.php:195
+msgid "AI Access"
+msgstr "AI 访问"
+
+#: includes/class-wpgeo-metabox.php:197
+msgid "Default (use site rules)"
+msgstr "默认（使用站点规则）"
+
+#: includes/class-wpgeo-metabox.php:204
+msgid "Training = model training crawlers. Search = AI search engine crawlers."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:153
+msgid "Arvo GEO Setup"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:154
+msgid "Setup"
+msgstr "设置"
+
+#: includes/class-wpgeo-onboarding.php:190
+msgid "Blog"
+msgstr "博客"
+
+#: includes/class-wpgeo-onboarding.php:191
+msgid "Business"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:192
+msgid "E-Commerce"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:193
+msgid "Education"
+msgstr "教育"
+
+#: includes/class-wpgeo-onboarding.php:194
+msgid "Finance"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:195
+msgid "Government"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:196
+msgid "Health"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:197
+msgid "Legal"
+msgstr "法律"
+
+#: includes/class-wpgeo-onboarding.php:198
+msgid "Nonprofit"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:199
+msgid "Portfolio"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:200
+msgid "SaaS"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:201
+msgid "Travel"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:202
+msgid "Other"
+msgstr "其他"
+
+#: includes/class-wpgeo-onboarding.php:307
+msgid "Welcome to Arvo GEO"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:308
+msgid "Optimize your site for AI search engines in 2 minutes."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:311
+msgid "detected — zero conflicts guaranteed"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:314
+msgid "WooCommerce detected — product optimization enabled"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:318
+#, php-format
+msgid "%d published posts ready to optimize"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:321
+msgid "What best describes your site?"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:330
+#: includes/class-wpgeo-onboarding.php:411
+msgid "Continue"
+msgstr "继续"
+
+#: includes/class-wpgeo-onboarding.php:341
+msgid "Choose your setup mode"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:342
+msgid "You can always change these settings later."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:347
+msgid "Simple"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:348
+msgid "Optimized for your site category. Best for most sites."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:352
+msgid "Expert"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:353
+msgid "Choose which modules to enable. For advanced users."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:367
+msgid "AI Crawler Tracker"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:368
+msgid "Monitor which AI bots visit your site"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:374
+#: includes/class-wpgeo-settings.php:410
+msgid "Schema JSON-LD"
+msgstr "Schema JSON-LD"
+
+#: includes/class-wpgeo-onboarding.php:375
+#: includes/class-wpgeo-settings.php:411
+msgid "Generate AI-optimized structured data"
+msgstr "生成 AI 优化的结构化数据"
+
+#: includes/class-wpgeo-onboarding.php:381
+#: includes/class-wpgeo-settings.php:418
+msgid "AI Meta Tags"
+msgstr "AI 元标签"
+
+#: includes/class-wpgeo-onboarding.php:382
+msgid "Add ai-* meta tags for AI comprehension"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:388
+msgid "llms.txt Generator"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:389
+msgid "Help AI understand your site structure"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:395
+msgid "GEO Content Analysis"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:396
+msgid "Score content AI readiness in the editor"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:402
+msgid "Robots.txt Suggestions"
+msgstr "Robots.txt 建议"
+
+#: includes/class-wpgeo-onboarding.php:403
+msgid "Get AI crawler rules for robots.txt"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:410
+#: includes/class-wpgeo-onboarding.php:458
+msgid "Back"
+msgstr "返回"
+
+#: includes/class-wpgeo-onboarding.php:422
+msgid "Connect AI Generation (Optional)"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:424
+msgid ""
+"An OpenRouter API key enables AI-powered content suggestions. You can skip "
+"this and add it later in Settings."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:429
+#: includes/class-wpgeo-settings.php:625
+msgid "How to get a free API key:"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:433
+#: includes/class-wpgeo-settings.php:629
+#, php-format
+msgid "Go to %s and create a free account"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:436
+#: includes/class-wpgeo-settings.php:632
+msgid "Click \"Keys\" in the left sidebar"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:437
+#: includes/class-wpgeo-settings.php:633
+msgid "Click \"Create Key\", give it a name (e.g. \"Arvo GEO\")"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:438
+msgid "Copy the key (starts with sk-or-v1-) and paste it below"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:441
+msgid ""
+"Free tier includes limited usage of many AI models. Your key is encrypted "
+"and never leaves your server."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:448
+#: includes/class-wpgeo-settings.php:651
+msgid "OpenRouter API Key"
+msgstr "OpenRouter API 密钥"
+
+#: includes/class-wpgeo-onboarding.php:460
+msgid "Skip"
+msgstr "跳过"
+
+#: includes/class-wpgeo-onboarding.php:461
+msgid "Save & Continue"
+msgstr "保存并继续"
+
+#: includes/class-wpgeo-onboarding.php:473
+msgid "You're all set!"
+msgstr "一切就绪！"
+
+#: includes/class-wpgeo-onboarding.php:474
+msgid "Arvo GEO is now optimizing your site for AI search engines."
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:476
+msgid "Go to Dashboard"
+msgstr "前往仪表盘"
+
+#: includes/class-wpgeo-onboarding.php:477
+#: includes/class-wpgeo-settings.php:176 includes/class-wpgeo-settings.php:177
+msgid "Settings"
+msgstr "设置"
+
+#: includes/class-wpgeo-onboarding.php:496
+msgid "All AI crawlers allowed"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:496
+msgid "Training crawlers blocked by default"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:497
+msgid "Auto-modify robots.txt enabled"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:499
+#, php-format
+msgid "Entity type: %s"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:501
+#, php-format
+msgid "llms.txt: up to %d URLs"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:502
+msgid "Content analysis: off (not needed for this type)"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:537
+msgid "Settings optimized for your category:"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:607
+msgid "Valid key format"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:610
+#: includes/class-wpgeo-onboarding.php:632
+msgid "Key should start with sk-or-v1- followed by 64 characters"
+msgstr ""
+
+#: includes/class-wpgeo-onboarding.php:626
+msgid "Please enter your API key, or click Skip to continue without one."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:98
+msgid ""
+"A physical robots.txt file exists in your site root. WordPress cannot "
+"dynamically modify it. To enable automatic AI crawler rules, delete the "
+"physical file and let WordPress manage robots.txt."
+msgstr ""
+"您的站点根目录中存在一个物理 robots.txt 文件。WordPress 无法动态修改它。要启"
+"用自动 AI 爬虫规则，请删除该物理文件，让 WordPress 管理 robots.txt。"
+
+#: includes/class-wpgeo-robots.php:136
+msgid "AI Crawler settings saved."
+msgstr "AI 爬虫设置已保存。"
+
+#: includes/class-wpgeo-robots.php:173
+msgid "Arvo GEO — Robots.txt"
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:179
+msgid "Auto-Apply to Robots.txt"
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:182
+msgid "Automatically inject AI crawler rules into your WordPress robots.txt"
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:187
+msgid ""
+"A physical robots.txt file exists in your site root. WordPress cannot filter "
+"it — auto-apply only works with the virtual robots.txt. Delete or rename the "
+"physical file to use auto-apply."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:191
+msgid "Crawler Allow/Block Settings"
+msgstr "爬虫允许/阻止设置"
+
+#: includes/class-wpgeo-robots.php:192
+msgid "Choose which AI crawlers to allow or block."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:200 includes/class-wpgeo-settings.php:512
+#: includes/class-wpgeo-settings.php:748
+msgid "Status"
+msgstr "状态"
+
+#: includes/class-wpgeo-robots.php:223
+msgid "Save Crawler Settings"
+msgstr "保存爬虫设置"
+
+#: includes/class-wpgeo-robots.php:228
+msgid "Robots.txt Preview"
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:230
+msgid "These rules are automatically applied to your robots.txt."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:232
+msgid ""
+"Enable \"Auto-Apply\" above to inject these rules automatically, or copy "
+"them manually."
+msgstr ""
+
+#: includes/class-wpgeo-robots.php:239
+msgid "Copy to Clipboard"
+msgstr "复制到剪贴板"
+
+#: includes/class-wpgeo-robots.php:242
+msgid "Copied!"
+msgstr "已复制！"
+
+#: includes/class-wpgeo-settings.php:126 includes/class-wpgeo-settings.php:127
+msgid "Dashboard"
+msgstr "仪表盘"
+
+#: includes/class-wpgeo-settings.php:136 includes/class-wpgeo-settings.php:137
+msgid "AI Access Control"
+msgstr "AI 访问控制"
+
+#: includes/class-wpgeo-settings.php:146 includes/class-wpgeo-settings.php:147
+#: includes/class-wpgeo-settings.php:414
+msgid "llms.txt"
+msgstr "llms.txt"
+
+#: includes/class-wpgeo-settings.php:166 includes/class-wpgeo-settings.php:167
+msgid "Content AI"
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:332
+msgid "AI settings saved."
+msgstr "AI设置已保存。"
+
+#: includes/class-wpgeo-settings.php:390
+msgid "Settings saved."
+msgstr "设置已保存。"
+
+#: includes/class-wpgeo-settings.php:402
+msgid "Arvo GEO — Settings"
+msgstr "Arvo GEO — 设置"
+
+#: includes/class-wpgeo-settings.php:407
+msgid "Module Toggles"
+msgstr "模块开关"
+
+#: includes/class-wpgeo-settings.php:415
+msgid "Auto-generate /llms.txt file"
+msgstr "自动生成 /llms.txt 文件"
+
+#: includes/class-wpgeo-settings.php:419
+msgid "Inject ai-* meta tags"
+msgstr "注入 ai-* 元标签"
+
+#: includes/class-wpgeo-settings.php:422
+msgid "Robots.txt Hints"
+msgstr "Robots.txt 提示"
+
+#: includes/class-wpgeo-settings.php:423
+msgid "Show AI crawler rules suggestions"
+msgstr "显示 AI 爬虫规则建议"
+
+#: includes/class-wpgeo-settings.php:426
+msgid "Auto-Modify robots.txt"
+msgstr "自动修改 robots.txt"
+
+#: includes/class-wpgeo-settings.php:428
+msgid "Automatically add AI crawler rules to robots.txt"
+msgstr "自动将 AI 爬虫规则添加到 robots.txt"
+
+#: includes/class-wpgeo-settings.php:429
+msgid ""
+"Uses the WordPress robots_txt filter. Does not work if a physical robots.txt "
+"file exists."
+msgstr ""
+"使用 WordPress 的 robots_txt 过滤器。如果存在物理 robots.txt 文件则不生效。"
+
+#: includes/class-wpgeo-settings.php:433
+msgid "Content Analysis"
+msgstr "内容分析"
+
+#: includes/class-wpgeo-settings.php:434
+msgid "GEO scoring in post editor"
+msgstr "在文章编辑器中进行 GEO 评分"
+
+#: includes/class-wpgeo-settings.php:437
+msgid "Crawler Tracker"
+msgstr "爬虫追踪器"
+
+#: includes/class-wpgeo-settings.php:438
+msgid "Track AI crawler visits"
+msgstr "追踪 AI 爬虫访问"
+
+#: includes/class-wpgeo-settings.php:441
+msgid "Freshness Signal"
+msgstr "新鲜度信号"
+
+#: includes/class-wpgeo-settings.php:442
+msgid "Include modification date signals"
+msgstr "包含修改日期信号"
+
+#: includes/class-wpgeo-settings.php:446
+msgid "Site Identity"
+msgstr "站点身份"
+
+#: includes/class-wpgeo-settings.php:449
+msgid "AI Site Description"
+msgstr "AI 站点描述"
+
+#: includes/class-wpgeo-settings.php:452
+msgid "A concise description of your site for AI crawlers (1-2 sentences)."
+msgstr "面向 AI 爬虫的简洁站点描述（1-2 句话）。"
+
+#: includes/class-wpgeo-settings.php:456
+msgid "Entity Type"
+msgstr "实体类型"
+
+#: includes/class-wpgeo-settings.php:467
+msgid "llms.txt Configuration"
+msgstr "llms.txt 配置"
+
+#: includes/class-wpgeo-settings.php:470
+msgid "Max URLs"
+msgstr "最大 URL 数"
+
+#: includes/class-wpgeo-settings.php:473
+msgid "Maximum number of content URLs to include (10-200)."
+msgstr "包含的内容 URL 最大数量（10-200）。"
+
+#: includes/class-wpgeo-settings.php:477
+msgid "Post Types"
+msgstr "文章类型"
+
+#: includes/class-wpgeo-settings.php:490
+msgid "Tracker Settings"
+msgstr "追踪器设置"
+
+#: includes/class-wpgeo-settings.php:493
+msgid "Raw Log Retention"
+msgstr "原始日志保留期"
+
+#: includes/class-wpgeo-settings.php:496
+msgid "days"
+msgstr "天"
+
+#: includes/class-wpgeo-settings.php:497
+msgid "Raw crawler log entries older than this will be automatically purged."
+msgstr "超过此期限的原始爬虫日志条目将被自动清除。"
+
+#: includes/class-wpgeo-settings.php:502
+msgid "Save Settings"
+msgstr "保存设置"
+
+#: includes/class-wpgeo-settings.php:506
+msgid "Scheduling Health"
+msgstr "计划任务状态"
+
+#: includes/class-wpgeo-settings.php:510
+msgid "Task"
+msgstr "任务"
+
+#: includes/class-wpgeo-settings.php:511
+msgid "Last Run"
+msgstr "上次运行"
+
+#: includes/class-wpgeo-settings.php:519
+msgid "Daily Maintenance"
+msgstr "每日维护"
+
+#: includes/class-wpgeo-settings.php:536
+msgid "Never"
+msgstr "从未"
+
+#: includes/class-wpgeo-settings.php:541
+msgid "Pending"
+msgstr "待处理"
+
+#: includes/class-wpgeo-settings.php:543
+msgid "Overdue"
+msgstr "已过期"
+
+#: includes/class-wpgeo-settings.php:545
+msgid "OK"
+msgstr "正常"
+
+#: includes/class-wpgeo-settings.php:572
+msgid "Database Usage"
+msgstr "数据库使用情况"
+
+#: includes/class-wpgeo-settings.php:575
+msgid "Raw Crawler Log"
+msgstr "原始爬虫日志"
+
+#: includes/class-wpgeo-settings.php:575 includes/class-wpgeo-settings.php:576
+#: includes/class-wpgeo-settings.php:577
+msgid "rows"
+msgstr "行"
+
+#: includes/class-wpgeo-settings.php:576
+msgid "Daily Aggregates"
+msgstr "每日汇总"
+
+#: includes/class-wpgeo-settings.php:577
+msgid "AI Referrals"
+msgstr "AI 引荐"
+
+#: includes/class-wpgeo-settings.php:578
+msgid "Total Size"
+msgstr "总大小"
+
+#: includes/class-wpgeo-settings.php:582
+msgid "Raw log exceeds 500K rows. Auto-retention has reduced to 30 days."
+msgstr "原始日志超过 50 万行。自动保留期已缩短至 30 天。"
+
+#: includes/class-wpgeo-settings.php:605
+msgid "Arvo GEO — Content AI"
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:610
+msgid "API Calls Today"
+msgstr "今日 API 调用次数"
+
+#: includes/class-wpgeo-settings.php:616
+msgid ""
+"When you use Content AI, your post content is sent to OpenRouter's API for "
+"processing. No data is sent without your explicit action (clicking "
+"\"Generate\" or triggering bulk generation)."
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:634
+msgid "Copy the key (starts with sk-or-v1-) and paste it in the field below"
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:637
+msgid ""
+"Free tier includes limited usage of many AI models. Your key is encrypted "
+"with AES-256-CBC and never leaves your server."
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:657
+msgid "Key saved and encrypted. Enter a new value to replace."
+msgstr ""
+
+#: includes/class-wpgeo-settings.php:659
+msgid "Get a free key at openrouter.ai/keys — stored encrypted."
+msgstr "在 openrouter.ai/keys 获取免费密钥 — 加密存储。"
+
+#: includes/class-wpgeo-settings.php:664
+msgid "AI Model"
+msgstr "AI 模型"
+
+#: includes/class-wpgeo-settings.php:676
+msgid "Auto-Generate on Save"
+msgstr "保存时自动生成"
+
+#: includes/class-wpgeo-settings.php:678
+msgid "Generate AI content when a post is published (if fields are empty)"
+msgstr "发布文章时生成 AI 内容（如果字段为空）"
+
+#: includes/class-wpgeo-settings.php:682
+msgid "Generate"
+msgstr "生成"
+
+#: includes/class-wpgeo-settings.php:684
+msgid "AI Summary (for ai-summary meta tag)"
+msgstr "AI 摘要（用于 ai-summary 元标签）"
+
+#: includes/class-wpgeo-settings.php:685
+msgid "FAQ (for FAQPage schema)"
+msgstr "FAQ（用于 FAQPage Schema）"
+
+#: includes/class-wpgeo-settings.php:686
+msgid "Keywords (for ai-keywords meta tag)"
+msgstr "关键词（用于 ai-keywords 元标签）"
+
+#: includes/class-wpgeo-settings.php:690
+msgid "API Delay (seconds)"
+msgstr "API 延迟（秒）"
+
+#: includes/class-wpgeo-settings.php:693
+msgid ""
+"Seconds between API calls during bulk generation. Increase if you hit rate "
+"limits."
+msgstr "批量生成时 API 调用之间的间隔秒数。如遇到速率限制，请增加此值。"
+
+#: includes/class-wpgeo-settings.php:697
+msgid "Save AI Settings"
+msgstr "保存 AI 设置"
+
+#: includes/class-wpgeo-settings.php:702
+msgid "Bulk Generation"
+msgstr "批量生成"
+
+#: includes/class-wpgeo-settings.php:703
+msgid ""
+"Generate AI content for existing posts that are missing summaries, FAQ, or "
+"keywords."
+msgstr "为缺少摘要、FAQ 或关键词的现有文章生成 AI 内容。"
+
+#: includes/class-wpgeo-settings.php:710
+msgid "Posts"
+msgstr "文章"
+
+#: includes/class-wpgeo-settings.php:711
+msgid "Pages"
+msgstr "页面"
+
+#: includes/class-wpgeo-settings.php:713
+#: includes/class-wpgeo-woocommerce.php:233
+msgid "Products"
+msgstr "产品"
+
+#: includes/class-wpgeo-settings.php:720
+msgid "Only posts without existing data"
+msgstr "仅无现有数据的文章"
+
+#: includes/class-wpgeo-settings.php:723
+msgid "Start Bulk Generation"
+msgstr "开始批量生成"
+
+#: includes/class-wpgeo-settings.php:724
+msgid "Stop"
+msgstr "停止"
+
+#: includes/class-wpgeo-settings.php:742
+msgid "Recent Generations"
+msgstr "近期生成记录"
+
+#: includes/class-wpgeo-settings.php:746
+msgid "Post"
+msgstr "文章"
+
+#: includes/class-wpgeo-settings.php:749
+msgid "Time"
+msgstr "时间"
+
+#: includes/class-wpgeo-tracker.php:547
+#, php-format
+msgid "%1$d new AI crawler detected (%2$s). %3$sConfigure access%4$s"
+msgid_plural "%1$d new AI crawlers detected (%2$s). %3$sConfigure access%4$s"
+msgstr[0] "检测到 %1$d 个新的 AI 爬虫（%2$s）。%3$s配置访问权限%4$s"
+
+#~ msgid "AI rules"
+#~ msgstr "AI 规则"
+
+#~ msgid "Active"
+#~ msgstr "已启用"
+
+#~ msgid "Arvo GEO — AI Crawlers"
+#~ msgstr "Arvo GEO — AI 爬虫"
+
+#~ msgid "Arvo GEO — Overview"
+#~ msgstr "Arvo GEO — 概览"
+
+#~ msgid ""
+#~ "Choose which AI crawlers to allow or block. This generates robots.txt "
+#~ "suggestions below."
+#~ msgstr "选择允许或阻止哪些 AI 爬虫。下方将生成 robots.txt 建议。"
+
+#~ msgid "Company Market Share"
+#~ msgstr "公司市场份额"
+
+#~ msgid "Configure"
+#~ msgstr "配置"
+
+#~ msgid ""
+#~ "Copy and paste these rules into your robots.txt file. Arvo GEO does not "
+#~ "modify robots.txt automatically."
+#~ msgstr ""
+#~ "将这些规则复制并粘贴到您的 robots.txt 文件中。Arvo GEO 不会自动修改 "
+#~ "robots.txt。"
+
+#~ msgid "Crawler Frequency"
+#~ msgstr "爬虫频率"
+
+#~ msgid "Disabled"
+#~ msgstr "已禁用"
+
+#~ msgid "Fix"
+#~ msgstr "修复"
+
+#~ msgid "For reliable scheduling, set up a real system cron:"
+#~ msgstr "为确保可靠调度，请设置真实的系统 cron："
+
+#~ msgid "Freshness Impact"
+#~ msgstr "新鲜度影响"
+
+#~ msgid "GEO Overview"
+#~ msgstr "GEO 概览"
+
+#~ msgid "GEO Score vs Crawls"
+#~ msgstr "GEO 评分 vs 抓取次数"
+
+#~ msgid "Key saved (enter new to replace)"
+#~ msgstr "密钥已保存（输入新密钥以替换）"
+
+#~ msgid "Least Crawled Content"
+#~ msgstr "最少被抓取的内容"
+
+#~ msgid "Manage"
+#~ msgstr "管理"
+
+#~ msgid "Most Crawled Content"
+#~ msgstr "最常被抓取的内容"
+
+#~ msgid ""
+#~ "No AI crawler visits recorded yet. They will appear here once detected."
+#~ msgstr "尚未记录到 AI 爬虫访问。检测到后将显示在此处。"
+
+#~ msgid "No posts found. Create content and GEO scores will appear here."
+#~ msgstr "未找到文章。创建内容后 GEO 评分将显示在此处。"
+
+#~ msgid "Optimize"
+#~ msgstr "优化"
+
+#~ msgid "Recent AI Activity"
+#~ msgstr "近期 AI 活动"
+
+#~ msgid "Schema"
+#~ msgstr "Schema"
+
+#~ msgid "Score Distribution"
+#~ msgstr "评分分布"
+
+#~ msgid "Site Checklist"
+#~ msgstr "站点清单"
+
+#, php-format
+#~ msgid "Site GEO Score: %d"
+#~ msgstr "站点 GEO 评分：%d"
+
+#~ msgid "Title"
+#~ msgstr "标题"
+
+#~ msgid "View"
+#~ msgstr "查看"
+
+#~ msgid "View Full Dashboard"
+#~ msgstr "查看完整仪表盘"
+
+#~ msgid "is enabled — using system cron (recommended)."
+#~ msgstr "已启用 — 使用系统 cron（推荐）。"
+
+#~ msgid "Blocked Post Types"
+#~ msgstr "阻止的文章类型"
+
+#~ msgid "Arvo GEO — Crawler Dashboard"
+#~ msgstr "Arvo GEO — 爬虫仪表盘"
+
+#~ msgid "Industry Benchmarks"
+#~ msgstr "行业基准"
+
+#~ msgid "Activate Pro Dashboard — Free"
+#~ msgstr "激活 Pro 仪表盘 — 免费"
+
+#~ msgid ""
+#~ "Unlock all 18 dashboard widgets by sharing anonymous, aggregated crawler "
+#~ "statistics. No personal data, no content, no URLs."
+#~ msgstr ""
+#~ "通过共享匿名汇总的爬虫统计数据，解锁全部 18 个仪表盘小工具。不收集个人数"
+#~ "据、内容或 URL。"
+
+#~ msgid "Site Category"
+#~ msgstr "站点分类"
+
+#~ msgid "Select..."
+#~ msgstr "选择..."
+
+#~ msgid "See exactly what we collect"
+#~ msgstr "查看我们收集的具体数据"
+
+#~ msgid "Daily aggregate crawler statistics (which bots, how many visits)"
+#~ msgstr "每日爬虫汇总统计（哪些机器人、多少次访问）"
+
+#~ msgid "Site snapshot (WordPress version, theme, plugins, content counts)"
+#~ msgstr "站点快照（WordPress 版本、主题、插件、内容数量）"
+
+#~ msgid "Unknown bot user-agent strings"
+#~ msgstr "未知机器人的 user-agent 字符串"
+
+#~ msgid "Access control statistics (block rates)"
+#~ msgstr "访问控制统计（阻止率）"
+
+#~ msgid "AI referral traffic counts"
+#~ msgstr "AI 引荐流量统计"
+
+#~ msgid "NOT collected:"
+#~ msgstr "不收集："
+
+#~ msgid "content, individual URLs, IP addresses, personal data."
+#~ msgstr "内容、具体 URL、IP 地址、个人数据。"
+
+#~ msgid "Activate Pro Dashboard"
+#~ msgstr "激活 Pro 仪表盘"
+
+#~ msgid "Not Now"
+#~ msgstr "暂不"
+
+#~ msgid "Your site vs. industry average:"
+#~ msgstr "您的站点 vs 行业平均："
+
+#~ msgid "Metric"
+#~ msgstr "指标"
+
+#~ msgid "Your Site"
+#~ msgstr "您的站点"
+
+#~ msgid "Industry"
+#~ msgstr "行业"
+
+#~ msgid "Benchmarks will be available after the first data sync."
+#~ msgstr "基准数据将在首次数据同步后可用。"
+
+#~ msgid "Share anonymous crawler stats to unlock all widgets"
+#~ msgstr "共享匿名爬虫统计以解锁所有小工具"
+
+#~ msgid "Force Allow"
+#~ msgstr "强制允许"
+
+#~ msgid "Block AI Crawlers"
+#~ msgstr "阻止 AI 爬虫"
+
+#~ msgid "Block Scope"
+#~ msgstr "阻止范围"
+
+#~ msgid "Block Reason"
+#~ msgstr "阻止原因"
+
+#~ msgid "Internal note (optional)"
+#~ msgstr "内部备注（可选）"
+
+#~ msgid "AI Crawlers"
+#~ msgstr "AI 爬虫"
+
+#~ msgid "Crawler Dashboard"
+#~ msgstr "爬虫仪表盘"
+
+#~ msgid "AI Generation"
+#~ msgstr "AI 生成"
+
+#~ msgid "Telemetry Send"
+#~ msgstr "遥测发送"
+
+#~ msgid "Arvo GEO — AI Content Generation"
+#~ msgstr "Arvo GEO — AI 内容生成"
+
+#~ msgid "Pro Dashboard activated!"
+#~ msgstr "Pro 仪表盘已激活！"
+
+#~ msgid "Telemetry deactivated."
+#~ msgstr "遥测已停用。"
+
+#~ msgid "Data deletion requested. Your data will be removed within 72 hours."
+#~ msgstr "已请求数据删除。您的数据将在 72 小时内被移除。"
+
+#~ msgid "Blog / Media"
+#~ msgstr "博客 / 媒体"
+
+#~ msgid "Business / Corporate"
+#~ msgstr "商业 / 企业"
+
+#~ msgid "E-commerce / Shop"
+#~ msgstr "电子商务 / 商店"
+
+#~ msgid "Finance / Fintech"
+#~ msgstr "金融 / 金融科技"
+
+#~ msgid "Government / Public Sector"
+#~ msgstr "政府 / 公共部门"
+
+#~ msgid "Health / Medical"
+#~ msgstr "健康 / 医疗"
+
+#~ msgid "Nonprofit / NGO"
+#~ msgstr "非营利 / NGO"
+
+#~ msgid "Portfolio / Personal"
+#~ msgstr "作品集 / 个人"
+
+#~ msgid "SaaS / Technology"
+#~ msgstr "SaaS / 技术"
+
+#~ msgid "Travel / Hospitality"
+#~ msgstr "旅游 / 酒店"
