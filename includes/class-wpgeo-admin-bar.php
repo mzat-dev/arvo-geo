@@ -19,8 +19,8 @@ class WPGEO_Admin_Bar {
 	 */
 	public function __construct() {
 		add_action( 'admin_bar_menu', array( $this, 'add_admin_bar_node' ), 100 );
-		add_action( 'wp_head', array( $this, 'admin_bar_css' ) );
-		add_action( 'admin_head', array( $this, 'admin_bar_css' ) );
+		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_admin_bar_css' ) );
+		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_admin_bar_css' ) );
 	}
 
 	/**
@@ -109,27 +109,21 @@ class WPGEO_Admin_Bar {
 	}
 
 	/**
-	 * Output admin bar CSS.
+	 * Enqueue admin bar CSS via wp_add_inline_style.
 	 */
-	public function admin_bar_css() {
+	public function enqueue_admin_bar_css() {
 		if ( ! is_admin_bar_showing() || ! current_user_can( 'manage_options' ) ) {
 			return;
 		}
-		?>
-		<style>
-			.wpgeo-bar-dot {
-				display: inline-block;
-				width: 8px;
-				height: 8px;
-				border-radius: 50%;
-				margin-right: 4px;
-				vertical-align: middle;
-			}
-			.wpgeo-bar-good { background: #00a32a; }
-			.wpgeo-bar-ok { background: #dba617; }
-			.wpgeo-bar-poor { background: #d63638; }
-		</style>
-		<?php
+
+		$css = '.wpgeo-bar-dot {'
+			. 'display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px;vertical-align:middle;'
+			. '}'
+			. '.wpgeo-bar-good{background:#00a32a;}'
+			. '.wpgeo-bar-ok{background:#dba617;}'
+			. '.wpgeo-bar-poor{background:#d63638;}';
+
+		wp_add_inline_style( 'admin-bar', $css );
 	}
 }
 

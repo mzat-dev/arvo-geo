@@ -1,5 +1,5 @@
 === Arvo GEO — AI SEO Toolkit (GPTBot, llms.txt, AI schema) ===
-Contributors: arvo
+Contributors: mzatdev
 Tags: ai, seo, chatgpt, crawlers, geo
 Requires at least: 6.2
 Tested up to: 6.9
@@ -64,6 +64,22 @@ PHP 7.4 or higher. The plugin is tested with PHP 7.4 and 8.2+.
 2. GEO Score metabox in the post editor
 3. AI Access Control configuration
 4. llms.txt preview and management
+
+== External services ==
+
+This plugin can optionally connect to the OpenRouter API to generate AI-powered content suggestions (summaries, FAQs, keywords, and citation names).
+
+= OpenRouter API =
+
+* **What it does:** Provides AI-generated content suggestions for your posts using large language models.
+* **When data is sent:** Only when you explicitly click the "Generate" button in the post editor. No data is ever sent automatically.
+* **What data is sent:** The post title, a portion of the post content (up to 3000 characters), the site language, and the site name.
+* **Service provider:** OpenRouter, Inc.
+* **Service website:** [openrouter.ai](https://openrouter.ai)
+* **Terms of use:** [openrouter.ai/terms](https://openrouter.ai/terms)
+* **Privacy policy:** [openrouter.ai/privacy](https://openrouter.ai/privacy)
+
+This feature requires an OpenRouter API key, which you can obtain for free. The API key is encrypted on your server using AES-256-CBC and is never transmitted to any other service. If you do not configure an API key, no external connections are made.
 
 == Changelog ==
 
